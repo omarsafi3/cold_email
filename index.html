@@ -1,0 +1,2675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabCompass - Graduate Application CRM & Outreach Planner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Backgrounds & Surfaces */
+            --bg-base: #060911;
+            --bg-surface: #0c111e;
+            --bg-card: rgba(15, 22, 38, 0.75);
+            --bg-card-hover: rgba(22, 32, 54, 0.9);
+            --bg-panel: rgba(13, 19, 34, 0.85);
+            --bg-input: rgba(10, 15, 28, 0.8);
+            
+            /* Text & Accents */
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-card: rgba(255, 255, 255, 0.06);
+            --border-focus: rgba(16, 185, 129, 0.4);
+            
+            /* Signature Colors */
+            --emerald: #10b981;
+            --emerald-glow: rgba(16, 185, 129, 0.25);
+            --cyan: #06b6d4;
+            --cyan-glow: rgba(6, 182, 212, 0.25);
+            --amber: #f59e0b;
+            --amber-glow: rgba(245, 158, 11, 0.25);
+            --indigo: #8b5cf6;
+            --indigo-glow: rgba(139, 92, 246, 0.25);
+            --rose: #f43f5e;
+            
+            /* Tiers */
+            --tier-s: #f59e0b;
+            --tier-1: #38bdf8;
+            --tier-2: #94a3b8;
+            
+            /* Tracks */
+            --track-a: #a855f7;
+            --track-b: #14b8a6;
+            
+            /* Status Colors */
+            --status-not-started: #64748b;
+            --status-researching: #38bdf8;
+            --status-draft: #eab308;
+            --status-sent: #22c55e;
+            --status-follow-up: #f97316;
+            --status-reply: #10b981;
+            --status-interview: #a855f7;
+            --status-accepted: #14b8a6;
+            --status-rejected: #ef4444;
+            --status-skipped: #475569;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            background-image: 
+                radial-gradient(circle at 10% 0%, rgba(16, 185, 129, 0.07) 0%, transparent 35%),
+                radial-gradient(circle at 90% 10%, rgba(139, 92, 246, 0.07) 0%, transparent 35%),
+                radial-gradient(circle at 50% 100%, rgba(6, 182, 212, 0.05) 0%, transparent 40%);
+            background-attachment: fixed;
+            color: var(--text-primary);
+            line-height: 1.5;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        
+        /* Region Switcher Pills */
+        .region-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+            flex-wrap: wrap;
+        }
+        .region-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.45rem 1rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background: rgba(30, 41, 59, 0.6);
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .region-pill:hover {
+            border-color: var(--primary);
+            color: var(--text-primary);
+            transform: translateY(-1px);
+        }
+        .region-pill.active {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(6, 182, 212, 0.2));
+            border-color: var(--primary);
+            color: #34d399;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+        }
+        .country-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            padding: 0.2rem 0.55rem;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-subtle);
+            color: #cbd5e1;
+        }
+
+        
+        .badge.funding-badge {
+            background: rgba(234, 179, 8, 0.12);
+            color: #facc15;
+            border: 1px solid rgba(234, 179, 8, 0.3);
+            font-size: 0.68rem;
+            font-weight: 600;
+            padding: 0.2rem 0.5rem;
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            max-width: 100%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .badge.deadline-badge {
+            background: rgba(147, 51, 234, 0.12);
+            color: #c084fc;
+            border: 1px solid rgba(147, 51, 234, 0.3);
+            font-size: 0.68rem;
+            font-weight: 600;
+            padding: 0.2rem 0.5rem;
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        .meta-badges-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin: 0.5rem 0;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 7px;
+            height: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-base);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        /* Header */
+        header {
+            background: rgba(12, 17, 30, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 0.85rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px -5px rgba(0,0,0,0.5);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #10b981, #06b6d4);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            box-shadow: 0 4px 16px rgba(16, 185, 129, 0.35);
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .logo:hover .logo-icon {
+            transform: rotate(15deg) scale(1.05);
+        }
+
+        .logo h1 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.15rem;
+        }
+
+        .logo h1 span {
+            background: linear-gradient(135deg, #10b981, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .logo p {
+            font-size: 0.76rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .header-center {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .quick-search-btn {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            padding: 0.45rem 1.1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .quick-search-btn:hover {
+            border-color: rgba(16, 185, 129, 0.4);
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-primary);
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+        }
+        .kbd-shortcut {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 0.15rem 0.45rem;
+            border-radius: 6px;
+            font-size: 0.7rem;
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--text-secondary);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .profile-badge {
+            font-size: 0.8rem;
+            color: var(--text-primary);
+            background: rgba(16, 185, 129, 0.1);
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 0 12px rgba(16, 185, 129, 0.1);
+        }
+        .profile-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--emerald);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--emerald);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(0.85); }
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(12, 17, 30, 0.65);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 0.25rem 2rem;
+            display: flex;
+            gap: 0.4rem;
+            overflow-x: auto;
+            align-items: center;
+        }
+
+        nav button.tab-btn {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            padding: 0.75rem 1.1rem;
+            font-size: 0.87rem;
+            font-weight: 500;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        nav button.tab-btn:hover {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        nav button.tab-btn.active {
+            color: #10b981;
+            background: rgba(16, 185, 129, 0.12);
+            font-weight: 600;
+            box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.3);
+        }
+
+        .nav-actions {
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        /* Main Container */
+        main {
+            flex: 1;
+            padding: 2rem;
+            max-width: 1480px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Buttons & Badges */
+        .btn {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-primary);
+            border: 1px solid var(--border-subtle);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        .btn:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-sm {
+            padding: 0.35rem 0.75rem;
+            font-size: 0.78rem;
+            border-radius: 6px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: #06111e;
+            border: none;
+            font-weight: 700;
+            box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #34d399, #10b981);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
+        }
+
+        .btn-blue {
+            background: linear-gradient(135deg, #38bdf8, #0284c7);
+            color: #06111e;
+            border: none;
+            font-weight: 700;
+            box-shadow: 0 4px 14px rgba(56, 189, 248, 0.3);
+        }
+        .btn-blue:hover {
+            background: linear-gradient(135deg, #7dd3fc, #38bdf8);
+            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.45);
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.2rem 0.55rem;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .badge.tier-s { 
+            background: rgba(245, 158, 11, 0.15); 
+            color: #fbbf24; 
+            border: 1px solid rgba(245, 158, 11, 0.4); 
+            box-shadow: 0 0 10px rgba(245, 158, 11, 0.15);
+        }
+        .badge.tier-1 { 
+            background: rgba(56, 189, 248, 0.15); 
+            color: #38bdf8; 
+            border: 1px solid rgba(56, 189, 248, 0.4); 
+        }
+        .badge.tier-2 { 
+            background: rgba(148, 163, 184, 0.15); 
+            color: #cbd5e1; 
+            border: 1px solid rgba(148, 163, 184, 0.3); 
+        }
+
+        .badge.track-a { 
+            background: rgba(168, 85, 247, 0.15); 
+            color: #c084fc; 
+            border: 1px solid rgba(168, 85, 247, 0.4); 
+            box-shadow: 0 0 10px rgba(168, 85, 247, 0.15);
+        }
+        .badge.track-b { 
+            background: rgba(20, 184, 166, 0.15); 
+            color: #2dd4bf; 
+            border: 1px solid rgba(20, 184, 166, 0.4); 
+            box-shadow: 0 0 10px rgba(20, 184, 166, 0.15);
+        }
+        .badge.track-ab { 
+            background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(20, 184, 166, 0.2)); 
+            color: #e9d5ff; 
+            border: 1px solid rgba(192, 132, 252, 0.5); 
+        }
+
+        /* Dashboard Styles */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            padding: 1.35rem 1.5rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 20px -4px rgba(0,0,0,0.4);
+        }
+        .stat-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 30px -4px rgba(0,0,0,0.6);
+        }
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #10b981, transparent);
+            opacity: 0.6;
+        }
+
+        .stat-title {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        .stat-value {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            color: var(--text-primary);
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .chart-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            padding: 1.6rem;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px -4px rgba(0,0,0,0.4);
+        }
+
+        .chart-title {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .pipeline-bar {
+            display: flex;
+            height: 32px;
+            border-radius: 8px;
+            overflow: hidden;
+            background: rgba(0, 0, 0, 0.4);
+            margin-bottom: 1.25rem;
+            border: 1px solid var(--border-subtle);
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .pipeline-segment {
+            height: 100%;
+            transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+        }
+        .pipeline-segment:hover {
+            filter: brightness(1.2);
+        }
+
+        .pipeline-labels {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 0.6rem;
+        }
+
+        .pipeline-label-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+            background: rgba(255, 255, 255, 0.02);
+            padding: 0.4rem 0.6rem;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .pipeline-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 3px;
+        }
+
+        /* Directory Controls */
+        .controls {
+            display: flex;
+            gap: 0.85rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            padding: 1rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-subtle);
+            align-items: center;
+        }
+
+        .search-bar {
+            flex: 1;
+            min-width: 280px;
+            background: var(--bg-input);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-primary);
+            padding: 0.65rem 1.1rem;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            transition: all 0.2s;
+        }
+        .search-bar:focus {
+            outline: none;
+            border-color: var(--emerald);
+            box-shadow: 0 0 0 3px var(--emerald-glow);
+        }
+
+        select, input[type="text"], input[type="email"], input[type="date"], textarea {
+            background: var(--bg-input);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-primary);
+            padding: 0.65rem 1rem;
+            border-radius: 8px;
+            font-size: 0.86rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        select:focus, input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--emerald);
+            box-shadow: 0 0 0 3px var(--emerald-glow);
+        }
+
+        /* Professor Cards Grid */
+        .prof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 1.35rem;
+        }
+
+        .prof-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-card);
+            border-left: 4px solid var(--status-not-started);
+            border-radius: 12px;
+            padding: 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 4px 20px -4px rgba(0,0,0,0.3);
+        }
+
+        .prof-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 12px 35px -8px rgba(0,0,0,0.6);
+        }
+
+        .prof-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .prof-name {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .prof-rank {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .prof-meta {
+            font-size: 0.85rem;
+            color: #38bdf8;
+            font-weight: 600;
+            margin-top: 0.15rem;
+        }
+
+        .prof-dept {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .badges {
+            display: flex;
+            gap: 0.35rem;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .prof-actions {
+            display: flex;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            flex-wrap: wrap;
+        }
+
+        .prof-actions a, .prof-actions button {
+            color: var(--text-secondary);
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-subtle);
+            padding: 0.3rem 0.65rem;
+            border-radius: 6px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+        .prof-actions a:hover, .prof-actions button:hover {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .prof-alignment {
+            font-size: 0.82rem;
+            color: #cbd5e1;
+            background: rgba(0, 0, 0, 0.35);
+            padding: 0.65rem 0.8rem;
+            border-radius: 6px;
+            border-left: 2px solid var(--emerald);
+            line-height: 1.45;
+        }
+
+        .card-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+        }
+
+        .card-row select {
+            padding: 0.35rem 0.6rem;
+            font-size: 0.78rem;
+        }
+
+        .priority-stars {
+            display: flex;
+            gap: 0.2rem;
+            cursor: pointer;
+            color: rgba(255, 255, 255, 0.15);
+            font-size: 1.15rem;
+            transition: color 0.15s;
+        }
+
+        .priority-stars .active {
+            color: #fbbf24;
+            text-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+        }
+
+        .prof-notes {
+            width: 100%;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-primary);
+            border-radius: 6px;
+            padding: 0.45rem 0.65rem;
+            font-size: 0.78rem;
+            resize: vertical;
+            min-height: 48px;
+            font-family: inherit;
+        }
+
+        /* Email Generator Studio */
+        .email-gen-container {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 1.75rem;
+        }
+
+        @media (max-width: 960px) {
+            .email-gen-container { grid-template-columns: 1fr; }
+            .charts-grid { grid-template-columns: 1fr; }
+        }
+
+        .email-form {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            padding: 1.75rem;
+            border-radius: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.1rem;
+            box-shadow: 0 4px 20px -4px rgba(0,0,0,0.4);
+        }
+
+        .email-form h3 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .email-form label {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .applicant-summary {
+            background: rgba(16, 185, 129, 0.06);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            padding: 1rem 1.2rem;
+            border-radius: 10px;
+            font-size: 0.78rem;
+            color: #cbd5e1;
+            line-height: 1.55;
+            box-shadow: inset 0 0 15px rgba(16, 185, 129, 0.04);
+        }
+        .applicant-summary strong {
+            color: #10b981;
+        }
+
+        .email-preview {
+            background: #080c16;
+            border: 1px solid var(--border-subtle);
+            padding: 1.75rem;
+            border-radius: 14px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            box-shadow: 0 10px 35px -5px rgba(0,0,0,0.6);
+        }
+
+        .email-preview pre {
+            white-space: pre-wrap;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.84rem;
+            line-height: 1.65;
+            color: #e2e8f0;
+            flex: 1;
+            overflow-y: auto;
+            max-height: 650px;
+            padding: 1rem;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Kanban Board */
+        .kanban-board {
+            display: flex;
+            gap: 1.25rem;
+            overflow-x: auto;
+            padding-bottom: 1.5rem;
+            min-height: calc(100vh - 240px);
+        }
+
+        .kanban-column {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            min-width: 290px;
+            max-width: 290px;
+            display: flex;
+            flex-direction: column;
+            max-height: 82vh;
+            box-shadow: 0 4px 20px -4px rgba(0,0,0,0.4);
+        }
+
+        .kanban-header {
+            padding: 1rem 1.15rem;
+            border-bottom: 1px solid var(--border-subtle);
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.88rem;
+        }
+
+        .kanban-cards {
+            padding: 0.85rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .k-card {
+            background: rgba(10, 15, 28, 0.9);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 0.85rem;
+            cursor: grab;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        .k-card:hover {
+            border-color: var(--emerald);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+        }
+        .k-card:active {
+            cursor: grabbing;
+            transform: scale(0.98);
+        }
+        .k-card-title {
+            font-weight: 700;
+            font-size: 0.88rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .k-card-uni {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: linear-gradient(180deg, #10b981, #38bdf8, #8b5cf6, transparent);
+            top: 0;
+            bottom: 0;
+            left: 20px;
+        }
+
+        .timeline-item {
+            padding: 1.25rem 0 1.25rem 55px;
+            position: relative;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            background: var(--emerald);
+            border-radius: 50%;
+            left: 14px;
+            top: 28px;
+            z-index: 1;
+            box-shadow: 0 0 12px var(--emerald);
+        }
+
+        .timeline-content {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            padding: 1.4rem 1.6rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px -4px rgba(0,0,0,0.4);
+        }
+
+        .timeline-date {
+            color: #10b981;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 0.35rem;
+        }
+
+        .timeline-content h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 0.45rem;
+        }
+
+        .timeline-content p {
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            line-height: 1.55;
+        }
+
+        /* Modals */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(4, 7, 15, 0.8);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            padding: 1.5rem;
+        }
+        .modal-overlay.active {
+            display: flex;
+            animation: fadeIn 0.2s ease-out;
+        }
+        .modal {
+            background: #0f1626;
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            width: 100%;
+            max-width: 620px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            box-shadow: 0 25px 60px -10px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,255,255,0.08);
+        }
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .modal-header h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+        }
+        .modal-close {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: color 0.15s;
+        }
+        .modal-close:hover {
+            color: var(--text-primary);
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.85rem;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .form-group.full-width {
+            grid-column: span 2;
+        }
+        .form-group label {
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        /* Spotlight Search */
+        .spotlight-modal {
+            max-width: 680px;
+            padding: 1.25rem;
+            background: #0d1322;
+        }
+        .spotlight-input {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--border-subtle);
+            padding: 0.95rem 1.2rem;
+            border-radius: 10px;
+            font-size: 1.05rem;
+            color: var(--text-primary);
+            margin-bottom: 0.85rem;
+        }
+        .spotlight-input:focus {
+            outline: none;
+            border-color: var(--emerald);
+            box-shadow: 0 0 0 3px var(--emerald-glow);
+        }
+        .spotlight-results {
+            max-height: 420px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+        .spotlight-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-subtle);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .spotlight-item:hover {
+            border-color: var(--emerald);
+            background: rgba(16, 185, 129, 0.08);
+            transform: translateX(3px);
+        }
+
+        /* Toast notifications */
+        .toast-container {
+            position: fixed;
+            bottom: 1.75rem;
+            right: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            z-index: 2000;
+        }
+        .toast {
+            background: #0f172a;
+            border: 1px solid var(--emerald);
+            color: var(--text-primary);
+            padding: 0.85rem 1.4rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6), 0 0 15px var(--emerald-glow);
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes slideUp {
+            from { transform: translateY(25px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2.5rem;
+            border-top: 1px solid var(--border-subtle);
+            background: rgba(12, 17, 30, 0.7);
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: auto;
+        }
+        footer a {
+            color: var(--emerald);
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="logo-icon">🧭</div>
+            <div>
+                <h1>Lab<span>Compass</span></h1>
+                <p>Canadian AI Graduate Research & Visiting Internship Outreach CRM</p>
+            </div>
+        </div>
+
+        <div class="header-center">
+            <button class="quick-search-btn" onclick="openSpotlight()">
+                <span>🔍 Quick Search / Command...</span>
+                <span class="kbd-shortcut">Ctrl+K</span>
+            </button>
+        </div>
+
+        <div class="header-actions">
+            <div class="profile-badge">
+                <span class="dot"></span>
+                <span><strong>Omar Safi</strong> · ISIMS Sfax (Top 8%)</span>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="openAddProfModal()">➕ Add Professor</button>
+        </div>
+    </header>
+
+    <nav>
+        <button class="tab-btn active" data-tab="dashboard">📊 Dashboard</button>
+        <button class="tab-btn" data-tab="directory">📋 Directory (<span id="tab-count">845</span>)</button>
+        <button class="tab-btn" data-tab="email">✉️ Cold Email Generator</button>
+        <button class="tab-btn" data-tab="kanban">📌 Kanban Board</button>
+        <button class="tab-btn" data-tab="timeline">📅 2026–2027 Timeline</button>
+        <div class="nav-actions">
+            <button class="btn btn-sm" onclick="exportData('csv')">📊 Export CSV</button>
+            <button class="btn btn-sm" onclick="exportData('json')">💾 Backup JSON</button>
+            <button class="btn btn-sm" onclick="document.getElementById('importFile').click()">📂 Import</button>
+            <input type="file" id="importFile" style="display:none" accept=".json" onchange="importData(event)">
+            <button class="btn btn-sm" style="color:var(--status-rejected)" onclick="resetData()">🔄 Reset</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Dashboard -->
+        <section id="dashboard" class="tab-content active">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-title">Worldwide Prospects</div>
+                    <div class="stat-value" id="stat-total">1,100+</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">🍁 Canada</div>
+                    <div class="stat-value" id="stat-canada" style="color:#f87171">401</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">🇪🇺 Europe</div>
+                    <div class="stat-value" id="stat-europe" style="color:#60a5fa">520+</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">🌏 Asia-Pac & Global</div>
+                    <div class="stat-value" id="stat-asiapac" style="color:#34d399">180+</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">⭐ Tier S Pioneers</div>
+                    <div class="stat-value" id="stat-tier-s" style="color:var(--tier-s)">280+</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Contacted / Replies</div>
+                    <div class="stat-value" id="stat-contacted" style="color:var(--status-sent)">0 / 0</div>
+                </div>
+            </div>
+
+            <div class="chart-card" style="margin-bottom: 2rem;">
+                <div class="chart-title">Outreach Pipeline Funnel</div>
+                <div class="pipeline-bar" id="pipeline-bar"></div>
+                <div class="pipeline-labels" id="pipeline-labels"></div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-title">Track Distribution</div>
+                    <div id="track-dist" style="display:flex; flex-direction:column; gap:0.5rem;"></div>
+                </div>
+                <div class="chart-card">
+                    <div class="chart-title">Top Universities by Faculty Count</div>
+                    <div id="uni-dist" style="display:flex; flex-direction:column; gap:0.5rem;"></div>
+                </div>
+            </div>
+            <div class="chart-card" id="action-center" style="margin-top:1.5rem;">
+                <div class="chart-title">Action Center</div>
+                <div id="action-center-content" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem;"></div>
+            </div>
+        </section>
+
+        <!-- Directory -->
+        <section id="directory" class="tab-content">
+            <div class="region-bar">
+                <button class="region-pill active" id="pill-all" onclick="filterByRegion('all')">🌍 Worldwide All (<span id="pill-count-all">1085</span>)</button>
+                <button class="region-pill" id="pill-canada" onclick="filterByRegion('Canada')">🍁 Canada (<span id="pill-count-canada">396</span>)</button>
+                <button class="region-pill" id="pill-europe" onclick="filterByRegion('Europe')">🇪🇺 Europe (<span id="pill-count-europe">509</span>)</button>
+                <button class="region-pill" id="pill-asiapac" onclick="filterByRegion('Asia-Pacific')">🌏 Asia-Pacific (<span id="pill-count-asiapac">143</span>)</button>
+                <button class="region-pill" id="pill-mideast" onclick="filterByRegion('Middle East')">🕌 Middle East (<span id="pill-count-mideast">37</span>)</button>
+            </div>
+            <div class="controls">
+                <input type="text" id="search-input" class="search-bar" placeholder="Search by name, university, lab, country, research topic..." oninput="renderDirectory()">
+                <select id="filter-country" onchange="renderDirectory()">
+                    <option value="all">All Countries</option>
+                </select>
+                <select id="filter-tier" onchange="renderDirectory()">
+                    <option value="all">All Tiers (S, 1, 2)</option>
+                    <option value="S">Tier S (Top Pioneers / Directors)</option>
+                    <option value="1">Tier 1 (Senior Faculty & Core Labs)</option>
+                    <option value="2">Tier 2 (Emerging & Applied Labs)</option>
+                </select>
+                <select id="filter-track" onchange="renderDirectory()">
+                    <option value="all">All Tracks</option>
+                    <option value="A">Track A (Discrete Diffusion, Flow & Non-AR)</option>
+                    <option value="B">Track B (FL, Privacy & Medical Imaging)</option>
+                    <option value="AB">Track AB (Both)</option>
+                </select>
+                <select id="filter-status" onchange="renderDirectory()">
+                    <option value="all">All Statuses</option>
+                </select>
+                <button class="btn btn-primary" onclick="openAddProfModal()">➕ Add New</button>
+            </div>
+            
+            <div id="showing-count" style="color:var(--text-secondary); font-size:0.85rem; margin-bottom:0.8rem; font-weight:500;"></div>
+            <div class="prof-grid" id="prof-grid">
+                <!-- Cards generated by JS -->
+            </div>
+        </section>
+
+        <!-- Email Generator -->
+        <section id="email" class="tab-content">
+            <div class="email-gen-container">
+                <div class="email-form">
+                    <h3>✉️ Cold Outreach Studio</h3>
+                    
+                    <div class="applicant-summary">
+                        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.5rem;">
+                            <span style="font-weight:700; color:#10b981; font-size:0.82rem; text-transform:uppercase; letter-spacing:0.05em;">🛡️ Verified Research Profile</span>
+                            <span class="badge" style="background:rgba(16,185,129,0.15); color:#10b981; border:1px solid rgba(16,185,129,0.3); font-size:0.68rem;">ISIMS Sfax · Top 8%</span>
+                        </div>
+                        • <strong>Omar Safi</strong> — 3rd Year CS Engineering, ISIMS Sfax (Top 8% cohort · 1st in AI course: 19.00/20).<br>
+                        • <strong>English Proficiency:</strong> TOEFL 110/120 (CEFR C1 · 5.5/6.0 writing).<br>
+                        • <strong>Track A (CRNS 2026 / Dr. Jamoussi):</strong> Discrete text diffusion (DiffusionBERT, LLaDA @ 125M), blockwise decoding (512 to 60 denoising steps; measured 1.54x end-to-end wall-clock speedup), GPT-2 energy-guided sampling (40.17% ROUGE-L). Implemented VAE, RealNVP, and 1000-step DDPM on CelebA.<br>
+                        • <strong>Track B (CRNS 2025 / Dr. Ammar):</strong> 4-client federated learning in TensorFlow & Flower for 4-class chest X-ray classification (9,213 images). SE-ResNet50V2 (90.4% accuracy, 89.5% Macro-F1). Proposed non-IID inverse validation-loss aggregation (w_i = 1/(val_loss_i + eps)), achieving 90.0% accuracy, 88.5% Macro-F1 (+0.6% over FedAvg).
+                    </div>
+
+                    <div>
+                        <label>1. Select Target Professor</label>
+                        <select id="email-prof-select" onchange="generateEmail()" style="width:100%; margin-top:0.35rem;">
+                            <option value="">-- Choose a professor --</option>
+                        </select>
+                    </div>
+                    
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem;">
+                        <div>
+                            <label>2. Purpose</label>
+                            <select id="email-template" onchange="generateEmail()" style="width:100%; margin-top:0.35rem;">
+                                <option value="pfe">PFE / Visiting Intern (Available from Feb 2027 onward)</option>
+                                <option value="phd">Direct PhD / MSc Inquiry (Fall 2027)</option>
+                                <option value="followup">Follow-Up (10–14 Days Later)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>3. Language</label>
+                            <select id="email-lang" onchange="generateEmail()" style="width:100%; margin-top:0.35rem;">
+                                <option value="auto">Auto (based on country)</option>
+                                <option value="en">🇺🇸 English (UofT, Waterloo, UBC...)</option>
+                                <option value="fr">🇫🇷 Français (Mila, UdeM, Moncton, ÉTS...)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <label>Custom Research Hook / Specific Paper</label>
+                            <span style="font-size:0.72rem; color:var(--text-muted);">Click chip to insert</span>
+                        </div>
+                        <input type="text" id="email-custom-hook" placeholder="e.g., your recent work on discrete diffusion / federated CXR segmentation..." oninput="generateEmail()" style="width:100%; margin-top:0.35rem;">
+                        <div style="display:flex; gap:0.35rem; flex-wrap:wrap; margin-top:0.45rem;">
+                            <button type="button" class="btn btn-sm" style="font-size:0.7rem; padding:0.2rem 0.5rem;" onclick="setHook('discrete text diffusion and blockwise multi-block decoding')">+ Discrete Diffusion</button>
+                            <button type="button" class="btn btn-sm" style="font-size:0.7rem; padding:0.2rem 0.5rem;" onclick="setHook('energy-guided sampling with GPT-2 scoring')">+ Energy Guidance</button>
+                            <button type="button" class="btn btn-sm" style="font-size:0.7rem; padding:0.2rem 0.5rem;" onclick="setHook('federated medical imaging and inverse validation-loss aggregation')">+ Medical FL</button>
+                            <button type="button" class="btn btn-sm" style="font-size:0.7rem; padding:0.2rem 0.5rem;" onclick="setHook('SE-ResNet50V2 architecture with squeeze-and-excitation attention')">+ SE-ResNet</button>
+                        </div>
+                    </div>
+
+                    <div style="display:flex; gap:0.6rem; flex-wrap:wrap; margin-top:0.5rem;">
+                        <button class="btn btn-primary" onclick="markAsSentAndSchedule()">⚡ Mark Sent & Follow-Up in 10d</button>
+                        <button class="btn btn-blue" onclick="openMailClient()">🚀 Open in Mail Client</button>
+                        <button class="btn" onclick="sendViaLocalDispatcher()">🛡️ Send via Local Dispatcher</button>
+                        <button class="btn" onclick="copyEmail()">📋 Copy Text</button>
+                    </div>
+                    <div id="dispatcher-status" style="font-size:.74rem;color:var(--text-muted);margin-top:.55rem">Local dispatcher: checking...</div>
+                </div>
+                <div class="email-preview">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; border-bottom:1px solid rgba(255,255,255,0.06); padding-bottom:0.75rem;">
+                        <div style="display:flex; align-items:center; gap:0.5rem;">
+                            <div style="display:flex; gap:5px;">
+                                <span style="width:10px; height:10px; border-radius:50%; background:#ef4444; display:inline-block;"></span>
+                                <span style="width:10px; height:10px; border-radius:50%; background:#eab308; display:inline-block;"></span>
+                                <span style="width:10px; height:10px; border-radius:50%; background:#22c55e; display:inline-block;"></span>
+                            </div>
+                            <span style="font-weight:600; font-size:0.82rem; color:var(--text-secondary); margin-left:0.5rem;" id="email-target-info">Draft Preview</span>
+                        </div>
+                        <div style="display:flex; gap:0.4rem;">
+                            <button class="btn btn-sm" onclick="copyEmail()">📋 Copy</button>
+                            <button class="btn btn-sm btn-blue" onclick="openMailClient()">🚀 Send</button>
+                            <button class="btn btn-sm" onclick="sendViaLocalDispatcher()">🛡️ Local Send</button>
+                        </div>
+                    </div>
+                    <div id="generated-email-container" style="display:none"></div>
+                    <div id="email-quality" style="margin-bottom:.75rem;"></div>
+                    <pre id="email-output" contenteditable="true" spellcheck="true">Select a professor from the dropdown above to generate a personalized email...</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kanban -->
+        <section id="kanban" class="tab-content">
+            <div class="kanban-board" id="kanban-board">
+                <!-- Columns generated by JS -->
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section id="timeline" class="tab-content">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">September 2026</div>
+                        <h4>Finalize Lab Shortlist & Portfolio</h4>
+                        <p>Polish your GitHub repositories (DiffusionBERT/LLaDA blockwise decoding, FL Flower pipeline) and technical reports. Target Tier S professors in Track A & B.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">October 2026</div>
+                        <h4>Cold Outreach & Mila Supervision Portal</h4>
+                        <p>Send personalized emails to Tier S & Tier 1 professors. Simultaneously submit requests on the Mila Supervision Portal. Follow up after 7–10 days.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">November 2026</div>
+                        <h4>Interviews & Formal Invitation Letter</h4>
+                        <p>Complete video interviews with prospective PIs. Finalize the research topic and secure the official institutional invitation letter (Mila, UBC VIRS, UofT IVR, ÉTS, Moncton).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">December 2026</div>
+                        <h4>Submit LMIA-Exempt Work Permit Application</h4>
+                        <p>Apply for the Canadian Work Permit under <strong>Code C44 (Research Trainee / PFE)</strong>. Complete biometrics and medical exam promptly.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">January 2027</div>
+                        <h4>Visa Issuance & Travel Logistics</h4>
+                        <p>Receive work permit approval / Port of Entry letter. Book flights, arrange accommodation, and prepare onboarding.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">February – July 2027</div>
+                        <h4>PFE Research Internship in Canada</h4>
+                        <p>Execute research project at the Canadian host lab. Submit papers to leading venues (NeurIPS, ICML, MICCAI, ICLR).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">September 2027</div>
+                        <h4>Transition to Funded PhD / MSc Program</h4>
+                        <p>Direct transition into a funded PhD/MSc under your host professor's supervision upon defending your engineering diploma.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Add/Edit Professor Modal -->
+    <div class="modal-overlay" id="prof-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="modal-title">➕ Add Custom Professor</h3>
+                <button class="modal-close" onclick="closeProfModal()">&times;</button>
+            </div>
+            <form id="prof-form" onsubmit="handleSaveProf(event)">
+                <input type="hidden" id="prof-form-id">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="prof-form-name" required placeholder="e.g. Yoshua Bengio">
+                    </div>
+                    <div class="form-group">
+                        <label>Rank / Title</label>
+                        <input type="text" id="prof-form-rank" placeholder="e.g. Full Prof. / Scientific Director">
+                    </div>
+                    <div class="form-group">
+                        <label>University *</label>
+                        <input type="text" id="prof-form-uni" required placeholder="e.g. Université de Montréal">
+                    </div>
+                    <div class="form-group">
+                        <label>Department</label>
+                        <input type="text" id="prof-form-dept" placeholder="e.g. DIRO / CS">
+                    </div>
+                    <div class="form-group">
+                        <label>Institute / Lab</label>
+                        <input type="text" id="prof-form-inst" placeholder="e.g. Mila / CIFAR AI Chair">
+                    </div>
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" id="prof-form-email" required placeholder="e.g. yoshua.bengio@mila.quebec">
+                    </div>
+                    <div class="form-group">
+                        <label>Website URL</label>
+                        <input type="text" id="prof-form-web" placeholder="https://...">
+                    </div>
+                    <div class="form-group">
+                        <label>Tier</label>
+                        <select id="prof-form-tier">
+                            <option value="S">Tier S (Pioneer / Director)</option>
+                            <option value="1">Tier 1 (Senior Faculty)</option>
+                            <option value="2">Tier 2 (Emerging / Applied)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Track</label>
+                        <select id="prof-form-track">
+                            <option value="A">Track A (Discrete Diffusion & GenAI)</option>
+                            <option value="B">Track B (FL & Medical AI)</option>
+                            <option value="AB">Track AB (Both)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Status</label>
+                        <select id="prof-form-status">
+                            <option value="not_contacted">Not Contacted</option>
+                            <option value="queued">Queued for Outreach</option>
+                            <option value="sent">Contacted (Sent)</option>
+                            <option value="replied_neutral">Neutral / Funding Reply</option>
+                            <option value="funding_required">External Funding Required</option>
+                            <option value="replied_positive">Positive Reply</option>
+                            <option value="interview">Interview Scheduled</option>
+                            <option value="offer">Offer Received</option>
+                            <option value="rejected">Rejected</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Research Alignment / Key Focus</label>
+                        <textarea id="prof-form-align" rows="2" placeholder="e.g. GFlowNets, non-autoregressive generation, discrete diffusion..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Recent Paper URL</label>
+                        <input type="text" id="prof-form-paper" placeholder="https://doi.org/... or lab publication URL">
+                    </div>
+                    <div class="form-group">
+                        <label>Research Evidence URL</label>
+                        <input type="text" id="prof-form-evidence" placeholder="Paper, project, GitHub, or portfolio URL">
+                    </div>
+                    <div class="form-group">
+                        <label>IANA Timezone</label>
+                        <input type="text" id="prof-form-timezone" placeholder="e.g. America/Toronto">
+                    </div>
+                    <div class="form-group">
+                        <label>Funding / Hosting Status</label>
+                        <select id="prof-form-funding-status">
+                            <option value="unknown">Unknown</option>
+                            <option value="funded">Funded opportunity indicated</option>
+                            <option value="external">External scholarship possible/required</option>
+                            <option value="unfunded">No current funding</option>
+                            <option value="confirmed">Host confirmed</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Reviewed Research Connection</label>
+                        <textarea id="prof-form-connection" rows="2" placeholder="A professor-specific sentence approved for outreach; leave blank to use the routing engine."></textarea>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Target Papers / Notes</label>
+                        <textarea id="prof-form-notes" rows="2" placeholder="Recent papers, lab synergy, specific project ideas..."></textarea>
+                    </div>
+                </div>
+                <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
+                    <button type="button" class="btn" onclick="closeProfModal()">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Professor</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Spotlight Search Modal -->
+    <div class="modal-overlay" id="spotlight-modal" onclick="handleSpotlightOverlayClick(event)">
+        <div class="modal spotlight-modal">
+            <input type="text" id="spotlight-input" class="spotlight-input" placeholder="Type to search professors, universities, tracks (e.g., 'Mila', 'Diffusion', 'S')..." oninput="renderSpotlightResults()">
+            <div class="spotlight-results" id="spotlight-results"></div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <footer>
+        <p>🧭 <strong>LabCompass</strong> · Built for Omar Safi's Graduate Research & Visiting Internship Outreach · Data verified August 2026</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script>
+        // Replaced with the real session token by labcompass_server.py.
+        // When opened via file:// the sentinel stays intact and Local Send stays disabled.
+        window.__LABCOMPASS_TOKEN__ = "LABCOMPASS_SESSION_TOKEN";
+        const STATUSES = {
+            'not_contacted': { label: 'Not Contacted', color: '#6b7280' },
+            'queued': { label: 'Queued', color: '#fbbf24' },
+            'sent': { label: 'Contacted', color: '#60a5fa' },
+            'opened': { label: 'Opened / Viewed', color: '#38bdf8' },
+            'replied_positive': { label: 'Positive Reply', color: '#34d399' },
+            'replied_neutral': { label: 'Neutral / Funding Reply', color: '#fbbf24' },
+            'funding_required': { label: 'External Funding Required', color: '#fb923c' },
+            'interview': { label: 'Interview Scheduled', color: '#a78bfa' },
+            'offer': { label: 'Offer Received 🎉', color: '#4ade80' },
+            'rejected': { label: 'Rejected / Ghosted', color: '#f87171' }
+        };
+
+        const COUNTRY_FLAGS = {
+            'Canada': '🍁 Canada',
+            'United Kingdom': '🇬🇧 United Kingdom',
+            'France': '🇫🇷 France',
+            'Germany': '🇩🇪 Germany',
+            'Switzerland': '🇨🇭 Switzerland',
+            'Netherlands': '🇳🇱 Netherlands',
+            'Italy': '🇮🇹 Italy',
+            'Spain': '🇪🇸 Spain',
+            'Belgium': '🇧🇪 Belgium',
+            'Sweden': '🇸🇪 Sweden',
+            'Austria': '🇦🇹 Austria',
+            'Finland': '🇫🇮 Finland',
+            'Denmark': '🇩🇰 Denmark',
+            'Norway': '🇳🇴 Norway',
+            'Ireland': '🇮🇪 Ireland',
+            'Portugal': '🇵🇹 Portugal',
+            'Greece': '🇬🇷 Greece',
+            'Czech Republic': '🇨🇿 Czech Republic',
+            'Poland': '🇵🇱 Poland',
+            'Luxembourg': '🇱🇺 Luxembourg',
+            'Singapore': '🇸🇬 Singapore',
+            'Hong Kong': '🇭🇰 Hong Kong',
+            'Australia': '🇦🇺 Australia',
+            'New Zealand': '🇳🇿 New Zealand',
+            'Saudi Arabia': '🇸🇦 Saudi Arabia',
+            'United Arab Emirates': '🇦🇪 UAE',
+            'Japan': '🇯🇵 Japan',
+            'South Korea': '🇰🇷 South Korea'
+        };
+
+        let state = {};
+        let activeRegion = 'all';
+
+        // file:// pages can deny localStorage. CRM persistence is useful, but it
+        // must never prevent the directory from rendering.
+        const storage = {
+            get(key) {
+                try { return window.localStorage ? window.localStorage.getItem(key) : null; }
+                catch (error) { console.warn('LabCompass storage unavailable:', error); return null; }
+            },
+            set(key, value) {
+                try { if (window.localStorage) window.localStorage.setItem(key, value); }
+                catch (error) { console.warn('LabCompass storage unavailable:', error); }
+            },
+            remove(key) {
+                try { if (window.localStorage) window.localStorage.removeItem(key); }
+                catch (error) { console.warn('LabCompass storage unavailable:', error); }
+            }
+        };
+
+        function deduplicateProfessors(list) {
+            const seen = new Set();
+            const result = [];
+            for (const p of list) {
+                const normEmail = (p.email || '').trim().toLowerCase();
+                const normName = (p.name || '').trim().toLowerCase().replace(/^dr\.\s+/, '').replace(/[^a-z]/g, '');
+                const key = normEmail || normName;
+                if (!seen.has(key)) {
+                    seen.add(key);
+                    result.push(p);
+                }
+            }
+            return result;
+        }
+
+        function initData() {
+            if (!window.PROFESSORS || !Array.isArray(window.PROFESSORS)) {
+                window.PROFESSORS = [];
+            }
+            window.PROFESSORS = deduplicateProfessors(window.PROFESSORS);
+
+            const saved = storage.get('labcompass_state');
+            if (saved) {
+                try {
+                    state = JSON.parse(saved);
+                } catch (e) {
+                    console.error("Failed to parse saved state", e);
+                    state = {};
+                }
+            }
+
+            window.PROFESSORS.forEach(p => {
+                const idStr = String(p.id);
+                if (!state[idStr]) {
+                    state[idStr] = {
+                        status: 'not_contacted',
+                        priority: p.priority || (p.tier === 'S' ? 5 : (p.tier === '1' ? 4 : 3)),
+                        notes: '',
+                        lastContact: null,
+                        nextFollowUp: null,
+                        fundingStatus: 'unknown',
+                        recentPaperUrl: '',
+                        evidenceUrl: '',
+                        timezone: '',
+                        proposedConnection: ''
+                    };
+                }
+            });
+
+            const statusFilter = document.getElementById('filter-status');
+            if (statusFilter && statusFilter.options.length <= 1) {
+                Object.entries(STATUSES).forEach(([key, info]) => {
+                    const option = document.createElement('option');
+                    option.value = key;
+                    option.textContent = info.label;
+                    statusFilter.appendChild(option);
+                });
+            }
+
+            saveState();
+            updateRegionPillCounts();
+            populateCountryDropdown();
+            renderDashboard();
+            renderDirectory();
+            renderKanban();
+            renderTimeline();
+            populateEmailProfSelect();
+        }
+
+        function saveState() {
+            storage.set('labcompass_state', JSON.stringify(state));
+        }
+
+        function updateRegionPillCounts() {
+            const profs = window.PROFESSORS || [];
+            const countAll = profs.length;
+            const countCanada = profs.filter(p => p.region === 'Canada').length;
+            const countEurope = profs.filter(p => p.region === 'Europe').length;
+            const countAsiaPac = profs.filter(p => p.region === 'Asia-Pacific').length;
+            const countMidEast = profs.filter(p => p.region === 'Middle East').length;
+
+            const elAll = document.getElementById('pill-count-all');
+            const elCan = document.getElementById('pill-count-canada');
+            const elEur = document.getElementById('pill-count-europe');
+            const elAsia = document.getElementById('pill-count-asiapac');
+            const elMid = document.getElementById('pill-count-mideast');
+
+            if (elAll) elAll.innerText = countAll;
+            if (elCan) elCan.innerText = countCanada;
+            if (elEur) elEur.innerText = countEurope;
+            if (elAsia) elAsia.innerText = countAsiaPac;
+            if (elMid) elMid.innerText = countMidEast;
+        }
+
+        function filterByRegion(region) {
+            activeRegion = region;
+            document.querySelectorAll('.region-pill').forEach(btn => btn.classList.remove('active'));
+            if (region === 'all') {
+                const el = document.getElementById('pill-all');
+                if (el) el.classList.add('active');
+            } else if (region === 'Canada') {
+                const el = document.getElementById('pill-canada');
+                if (el) el.classList.add('active');
+            } else if (region === 'Europe') {
+                const el = document.getElementById('pill-europe');
+                if (el) el.classList.add('active');
+            } else if (region === 'Asia-Pacific') {
+                const el = document.getElementById('pill-asiapac');
+                if (el) el.classList.add('active');
+            } else if (region === 'Middle East') {
+                const el = document.getElementById('pill-mideast');
+                if (el) el.classList.add('active');
+            }
+
+            populateCountryDropdown();
+            renderDirectory();
+        }
+
+        function populateCountryDropdown() {
+            const select = document.getElementById('filter-country');
+            if (!select) return;
+            const currentVal = select.value;
+            select.innerHTML = '<option value="">All Countries</option>';
+
+            const profs = window.PROFESSORS || [];
+            const countries = new Set();
+
+            profs.forEach(p => {
+                if (activeRegion === 'all' || p.region === activeRegion) {
+                    if (p.country) countries.add(p.country);
+                }
+            });
+
+            const sortedCountries = Array.from(countries).sort();
+            sortedCountries.forEach(country => {
+                const opt = document.createElement('option');
+                opt.value = country;
+                opt.textContent = COUNTRY_FLAGS[country] || country;
+                select.appendChild(opt);
+            });
+
+            if (countries.has(currentVal)) {
+                select.value = currentVal;
+            } else {
+                select.value = '';
+            }
+        }
+
+        function renderDashboard() {
+            const profs = window.PROFESSORS || [];
+            const total = profs.length;
+            const canada = profs.filter(p => p.region === 'Canada').length;
+            const europe = profs.filter(p => p.region === 'Europe').length;
+            const asiapacMideast = profs.filter(p => p.region === 'Asia-Pacific' || p.region === 'Middle East').length;
+            const tierS = profs.filter(p => p.tier === 'S').length;
+
+            let contacted = 0;
+            let replies = 0;
+
+            Object.keys(state).forEach(id => {
+                const st = state[id].status;
+                if (st !== 'not_contacted' && st !== 'queued') contacted++;
+                if (st === 'replied_positive' || st === 'interview' || st === 'offer') replies++;
+            });
+
+            const elTotal = document.getElementById('stat-total');
+            const elCan = document.getElementById('stat-canada');
+            const elEur = document.getElementById('stat-europe');
+            const elAsiaMid = document.getElementById('stat-asiapac') || document.getElementById('stat-asiapac-mideast');
+            const elTierS = document.getElementById('stat-tier-s');
+            const elContacted = document.getElementById('stat-contacted');
+
+            if (elTotal) elTotal.innerText = total.toLocaleString();
+            if (elCan) elCan.innerText = canada.toLocaleString();
+            if (elEur) elEur.innerText = europe.toLocaleString();
+            if (elAsiaMid) elAsiaMid.innerText = asiapacMideast.toLocaleString();
+            if (elTierS) elTierS.innerText = tierS.toLocaleString();
+            if (elContacted) elContacted.innerText = `${contacted} / ${replies}`;
+            const tabCount = document.getElementById('tab-count');
+            if (tabCount) tabCount.textContent = total.toLocaleString();
+
+            const trackDist = document.getElementById('track-dist');
+            if (trackDist) {
+                const trackCounts = ['A', 'B', 'AB'].map(track => ({
+                    track,
+                    count: profs.filter(p => p.track === track).length,
+                    label: track === 'A' ? 'Diffusion / Generative AI' : track === 'B' ? 'Federated / Medical AI' : 'Both tracks'
+                }));
+                trackDist.innerHTML = trackCounts.map(item => `<div style="display:flex;align-items:center;gap:.6rem"><span class="badge badge-track-${item.track.toLowerCase()}">Track ${item.track}</span><span style="flex:1;color:var(--text-secondary)">${item.label}</span><strong>${item.count}</strong></div>`).join('');
+            }
+
+            const uniDist = document.getElementById('uni-dist');
+            if (uniDist) {
+                const universityCounts = {};
+                profs.forEach(p => { universityCounts[p.university] = (universityCounts[p.university] || 0) + 1; });
+                const topUniversities = Object.entries(universityCounts).sort((a, b) => b[1] - a[1]).slice(0, 8);
+                uniDist.innerHTML = topUniversities.map(([university, count]) => `<div style="display:flex;align-items:center;gap:.6rem"><span style="flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${university}">${university}</span><strong>${count}</strong></div>`).join('');
+            }
+
+            const statusCounts = {};
+            Object.values(state).forEach(s => { statusCounts[s.status || 'not_contacted'] = (statusCounts[s.status || 'not_contacted'] || 0) + 1; });
+            const bar = document.getElementById('pipeline-bar');
+            const labels = document.getElementById('pipeline-labels');
+            const pipelineKeys = ['not_contacted','queued','sent','replied_neutral','funding_required','replied_positive','interview','offer','rejected'];
+            if (bar) bar.innerHTML = pipelineKeys.map(k => {
+                const n = statusCounts[k] || 0;
+                return `<div class="pipeline-segment" title="${STATUSES[k]?.label || k}: ${n}" style="width:${Math.max(0,n/Math.max(1,total)*100)}%;background:${STATUSES[k]?.color || '#64748b'}"></div>`;
+            }).join('');
+            if (labels) labels.innerHTML = pipelineKeys.map(k => `<div class="pipeline-label-item"><span class="pipeline-dot" style="background:${STATUSES[k]?.color || '#64748b'}"></span>${STATUSES[k]?.label || k}: <strong>${statusCounts[k] || 0}</strong></div>`).join('');
+
+            const action = document.getElementById('action-center-content');
+            if (action) {
+                const noEvidence = profs.filter(p => p.tier === 'S' && !(state[String(p.id)]?.evidenceUrl || p.evidence_url || p.website)).length;
+                const due = profs.filter(p => { const s=state[String(p.id)]||{}; return s.nextFollowUp && new Date(s.nextFollowUp) <= new Date() && ['sent','opened'].includes(s.status); }).length;
+                const funding = profs.filter(p => ['external','unfunded'].includes(state[String(p.id)]?.fundingStatus)).length;
+                action.innerHTML = [
+                    ['🧪','Tier S needing evidence review',noEvidence,'renderDirectory()'],
+                    ['⏰','Follow-ups due',due,"document.getElementById('filter-status').value='sent';renderDirectory()"],
+                    ['💳','External funding conversations',funding,"document.getElementById('filter-status').value='funding_required';renderDirectory()"],
+                    ['✅','Positive/interview leads',replies,"document.getElementById('filter-status').value='replied_positive';renderDirectory()"]
+                ].map(([icon,label,n,action]) => `<button class="btn" onclick="${action}" style="text-align:left;padding:.8rem;border:1px solid var(--border-subtle);background:rgba(255,255,255,.03)"><span style="font-size:1.15rem">${icon}</span><br><strong>${n}</strong><br><span style="color:var(--text-secondary);font-size:.75rem">${label}</span></button>`).join('');
+            }
+        }
+
+        function renderDirectory() {
+            const grid = document.getElementById('prof-grid');
+            if (!grid) return;
+            grid.innerHTML = '';
+
+            const search = (document.getElementById('search-input')?.value || '').toLowerCase();
+            const rawTrack = document.getElementById('filter-track')?.value || '';
+            const rawTier = document.getElementById('filter-tier')?.value || '';
+            const rawCountry = document.getElementById('filter-country')?.value || '';
+            const rawStatus = document.getElementById('filter-status')?.value || '';
+            const track = rawTrack === 'all' ? '' : rawTrack;
+            const tier = rawTier === 'all' ? '' : rawTier;
+            const country = rawCountry === 'all' ? '' : rawCountry;
+            const status = rawStatus === 'all' ? '' : rawStatus;
+
+            const filtered = (window.PROFESSORS || []).filter(p => {
+                const idStr = String(p.id);
+                const s = state[idStr] || {};
+
+                if (activeRegion !== 'all' && p.region !== activeRegion) return false;
+                if (country && p.country !== country) return false;
+                if (track && p.track !== track) return false;
+                if (tier && p.tier !== tier) return false;
+                if (status && s.status !== status) return false;
+
+                if (search) {
+                    const matchName = (p.name || '').toLowerCase().includes(search);
+                    const matchUni = (p.university || '').toLowerCase().includes(search);
+                    const matchDept = (p.department || '').toLowerCase().includes(search);
+                    const matchAlign = (p.alignment || '').toLowerCase().includes(search);
+                    const matchCountry = (p.country || '').toLowerCase().includes(search);
+                    const matchFunding = (p.funding || '').toLowerCase().includes(search);
+                    if (!matchName && !matchUni && !matchDept && !matchAlign && !matchCountry && !matchFunding) return false;
+                }
+                return true;
+            });
+
+            const elCount = document.getElementById('showing-count'); if (elCount) elCount.innerText = `Showing ${filtered.length} of ${(window.PROFESSORS || []).length} professors`;
+
+            filtered.forEach(p => {
+                const idStr = String(p.id);
+                const s = state[idStr] || { status: 'not_contacted', priority: 3, notes: '' };
+                const stInfo = STATUSES[s.status] || STATUSES['not_contacted'];
+
+                const countryLabel = COUNTRY_FLAGS[p.country] || p.country || 'Global';
+
+                const card = document.createElement('div');
+                card.className = 'prof-card';
+                card.innerHTML = `
+                    <div class="card-header">
+                        <div>
+                            <div class="prof-name">${p.name}</div>
+                            <div class="prof-title">${p.rank || 'Faculty'}</div>
+                        </div>
+                        <span class="badge badge-${(p.tier || '1').toLowerCase()}">Tier ${p.tier || '1'}</span>
+                    </div>
+
+                    <div class="prof-dept" style="margin-top:0.4rem; color:var(--text-muted); font-size:0.85rem;">
+                        <strong>${p.university}</strong>
+                        ${p.department ? ` • ${p.department}` : ''}
+                    </div>
+
+                    <div class="meta-badges-row">
+                        <span class="badge" style="background:rgba(255,255,255,0.06); color:#e2e8f0; border:1px solid rgba(255,255,255,0.15)">
+                            ${countryLabel}
+                        </span>
+                        <span class="badge badge-track-${(p.track || 'A').toLowerCase()}">Track ${p.track}</span>
+                        ${p.funding ? `<span class="badge funding-badge" title="${p.funding}">💰 ${p.funding.split('/')[0].trim()}</span>` : ''}
+                        ${p.deadline ? `<span class="badge deadline-badge" title="${p.deadline}">📅 ${p.deadline.split('|')[0].trim()}</span>` : ''}
+                        ${s.fundingStatus && s.fundingStatus !== 'unknown' ? `<span class="badge" style="background:rgba(251,146,60,.14);color:#fdba74;border:1px solid rgba(251,146,60,.35)">💳 ${s.fundingStatus}</span>` : ''}
+                    </div>
+
+                    <div class="prof-alignment" style="font-size:0.82rem; line-height:1.4; color:var(--text-secondary); margin:0.6rem 0; background:rgba(0,0,0,0.2); padding:0.5rem; border-radius:6px;">
+                        ${p.alignment || 'Generative AI & Privacy-Preserving Machine Learning research synergy.'}
+                    </div>
+                    ${s.recentPaperUrl || s.evidenceUrl ? `<div style="font-size:0.75rem;color:var(--text-muted)">${s.recentPaperUrl ? `<a href="${s.recentPaperUrl}" target="_blank" rel="noopener">Recent paper</a>` : ''}${s.recentPaperUrl && s.evidenceUrl ? ' · ' : ''}${s.evidenceUrl ? `<a href="${s.evidenceUrl}" target="_blank" rel="noopener">Evidence</a>` : ''}</div>` : ''}
+
+                    <div class="card-actions" style="display:flex; justify-content:space-between; align-items:center; margin-top:0.8rem; border-top:1px solid var(--border-color); padding-top:0.6rem;">
+                        <select onchange="updateStatus(${p.id}, this.value)" style="padding:0.3rem 0.6rem; font-size:0.78rem; border-radius:6px; background:var(--bg-card); color:${stInfo.color}; border:1px solid ${stInfo.color}">
+                            ${Object.keys(STATUSES).map(k => `<option value="${k}" ${s.status === k ? 'selected' : ''}>${STATUSES[k].label}</option>`).join('')}
+                        </select>
+                        <div style="display:flex; gap:0.4rem;">
+                            <button class="btn btn-secondary" onclick="openNotesModal(${p.id})" style="padding:0.3rem 0.6rem; font-size:0.78rem;">📝 Notes</button>
+                            <button class="btn btn-primary" onclick="quickSelectProfForEmail(${p.id})" style="padding:0.3rem 0.6rem; font-size:0.78rem;">✉️ Outreach</button>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function updateStatus(id, newStatus) {
+            const idStr = String(id);
+            if (!state[idStr]) state[idStr] = {};
+            state[idStr].status = newStatus;
+            if (newStatus !== 'not_contacted' && !state[idStr].lastContact) {
+                state[idStr].lastContact = new Date().toISOString();
+            }
+            saveState();
+            renderDashboard();
+            renderDirectory();
+            renderKanban();
+            renderTimeline();
+        }
+
+        function openNotesModal(id) {
+            const baseProfessor = (window.PROFESSORS || []).find(x => x.id === id);
+            const crm = state[String(id)] || {};
+            const p = baseProfessor ? {
+                ...baseProfessor,
+                proposed_connection: crm.proposedConnection || baseProfessor.proposed_connection,
+                evidence_url: crm.evidenceUrl || baseProfessor.evidence_url,
+                recent_paper_url: crm.recentPaperUrl || baseProfessor.recent_paper_url,
+                timezone: crm.timezone || baseProfessor.timezone
+            } : null;
+            if (!p) return;
+            const s = state[String(id)] || {};
+
+            const modal = document.getElementById('notes-modal');
+            if (!modal) return;
+            document.getElementById('modal-prof-name').innerText = p.name;
+            document.getElementById('modal-prof-uni').innerText = `${p.university} (${COUNTRY_FLAGS[p.country] || p.country})`;
+            document.getElementById('modal-notes-textarea').value = s.notes || '';
+            document.getElementById('modal-save-btn').onclick = () => {
+                state[String(id)].notes = document.getElementById('modal-notes-textarea').value;
+                saveState();
+                modal.classList.remove('active');
+            };
+            modal.classList.add('active');
+        }
+
+        function openAddProfModal(id = null) {
+            const modal = document.getElementById('prof-modal');
+            if (!modal) return;
+            const p = id == null ? {} : (window.PROFESSORS || []).find(x => x.id === id) || {};
+            const s = state[String(id)] || {};
+            document.getElementById('modal-title').innerText = id == null ? '➕ Add Custom Professor' : '✏️ Edit Professor';
+            document.getElementById('prof-form-id').value = id == null ? '' : id;
+            document.getElementById('prof-form-name').value = p.name || '';
+            document.getElementById('prof-form-rank').value = p.rank || '';
+            document.getElementById('prof-form-uni').value = p.university || '';
+            document.getElementById('prof-form-dept').value = p.department || '';
+            document.getElementById('prof-form-inst').value = p.institute || p.lab || '';
+            document.getElementById('prof-form-email').value = p.email || '';
+            document.getElementById('prof-form-web').value = p.website || '';
+            document.getElementById('prof-form-tier').value = p.tier || '2';
+            document.getElementById('prof-form-track').value = p.track || 'A';
+            document.getElementById('prof-form-status').value = s.status || 'not_contacted';
+            document.getElementById('prof-form-align').value = p.alignment || '';
+            document.getElementById('prof-form-notes').value = s.notes || '';
+            document.getElementById('prof-form-paper').value = s.recentPaperUrl || p.recent_paper_url || '';
+            document.getElementById('prof-form-evidence').value = s.evidenceUrl || p.evidence_url || '';
+            document.getElementById('prof-form-timezone').value = s.timezone || p.timezone || '';
+            document.getElementById('prof-form-funding-status').value = s.fundingStatus || 'unknown';
+            document.getElementById('prof-form-connection').value = s.proposedConnection || p.proposed_connection || '';
+            modal.classList.add('active');
+        }
+
+        function closeProfModal() {
+            document.getElementById('prof-modal')?.classList.remove('active');
+        }
+
+        function handleSaveProf(event) {
+            event.preventDefault();
+            const idField = document.getElementById('prof-form-id').value;
+            const id = idField ? Number(idField) : Math.max(0, ...(window.PROFESSORS || []).map(p => Number(p.id) || 0)) + 1;
+            const existing = (window.PROFESSORS || []).find(p => Number(p.id) === id);
+            const professor = existing || { id, region: 'Other', country: 'Other', priority: 3 };
+            Object.assign(professor, {
+                name: document.getElementById('prof-form-name').value.trim(),
+                rank: document.getElementById('prof-form-rank').value.trim(),
+                university: document.getElementById('prof-form-uni').value.trim(),
+                department: document.getElementById('prof-form-dept').value.trim(),
+                institute: document.getElementById('prof-form-inst').value.trim(),
+                lab: document.getElementById('prof-form-inst').value.trim(),
+                email: document.getElementById('prof-form-email').value.trim(),
+                website: document.getElementById('prof-form-web').value.trim(),
+                tier: document.getElementById('prof-form-tier').value,
+                track: document.getElementById('prof-form-track').value,
+                alignment: document.getElementById('prof-form-align').value.trim()
+            });
+            if (!existing) window.PROFESSORS.push(professor);
+            state[String(id)] = Object.assign(state[String(id)] || {}, {
+                status: document.getElementById('prof-form-status').value,
+                notes: document.getElementById('prof-form-notes').value.trim(),
+                recentPaperUrl: document.getElementById('prof-form-paper').value.trim(),
+                evidenceUrl: document.getElementById('prof-form-evidence').value.trim(),
+                timezone: document.getElementById('prof-form-timezone').value.trim(),
+                fundingStatus: document.getElementById('prof-form-funding-status').value,
+                proposedConnection: document.getElementById('prof-form-connection').value.trim()
+            });
+            saveState();
+            closeProfModal();
+            updateRegionPillCounts();
+            populateCountryDropdown();
+            populateEmailProfSelect();
+            renderDashboard(); renderDirectory(); renderKanban(); renderTimeline();
+        }
+
+        function closeModal() {
+            document.getElementById('notes-modal')?.classList.remove('active');
+        }
+
+        function quickSelectProfForEmail(id) {
+            showTab('email');
+            const select = document.getElementById('email-prof-select');
+            if (select) {
+                select.value = id;
+                generateEmail();
+            }
+        }
+
+        function populateEmailProfSelect() {
+            const select = document.getElementById('email-prof-select');
+            if (!select) return;
+            select.innerHTML = '<option value="">-- Choose Target Professor --</option>';
+            (window.PROFESSORS || []).forEach(p => {
+                const opt = document.createElement('option');
+                opt.value = p.id;
+                opt.textContent = `[${p.country}] ${p.name} - ${p.university} (Track ${p.track})`;
+                select.appendChild(opt);
+            });
+        }
+
+        function cleanAlignment(raw) {
+            if (!raw) return 'generative diffusion models and machine learning';
+            let clean = raw.trim().replace(/\.+$/, '');
+            const prefixes = ['Canada CIFAR AI Chair and former Google Brain Magenta visiting scientist', 'Canada CIFAR AI Chair', 'Vector Faculty', 'Mila Faculty', 'Amii Fellow', 'ERC Grantee', 'ELLIS Fellow', 'Director of', 'Major figure in', 'Leading expert in', 'Pioneer in', 'Pioneer of', 'Creator of', 'Pioneers', 'Researches', 'Focuses on', 'Focuses', 'Studies', 'Develops', 'Specializing in', 'Research focused on', 'Known for', 'Specialist in', 'International pioneer in', 'World authority in', 'Leading figure in', 'Top researcher in', 'Pioneering founder of', 'Foundational researcher in', 'pioneer at', 'expert in', 'researcher at', 'international expert in', 'top expert in', 'leading researcher in', 'renowned researcher in', 'deep learning pioneer in France', 'creator of', 'lead maintainer of'];
+            let changed = true;
+            while (changed) {
+                changed = false;
+                for (const prefix of prefixes) {
+                    if (clean.toLowerCase().startsWith(prefix.toLowerCase())) {
+                        clean = clean.substring(prefix.length).replace(/^[\s;:,]+/, '');
+                        changed = true;
+                    }
+                }
+            }
+            if (clean.includes(';')) {
+                const parts = clean.split(';').map(x => x.trim()).filter(Boolean);
+                clean = parts[parts.length - 1];
+            }
+            clean = clean.trim().replace(/\.+$/, '');
+            // Select whole grammatical clauses within budget (mirrors dispatcher.concise_alignment)
+            const clauses = clean.split(',').map(c => c.replace(/^and\s+/i, '').trim()).filter(Boolean);
+            let selected = [], total = 0;
+            for (const cl of clauses) {
+                const wl = cl.split(/\s+/).length;
+                const joiner = selected.length ? 1 : 0;
+                if (total + wl + joiner <= 8 || !selected.length) { selected.push(cl); total += wl + joiner; }
+                else break;
+            }
+            let res;
+            if (selected.length > 1) {
+                res = selected.slice(0, -1).join(', ') + ' and ' + selected[selected.length - 1];
+                if (res.split(/\s+/).length > 9) res = selected.slice(0, -1).join(', ');
+            } else if (selected.length === 1) {
+                res = selected[0];
+            } else {
+                res = clean;
+            }
+            return res.replace(/[,;:\s]+$/, '');
+        }
+
+        function buildSmartConnection(p, isFrench) {
+            if (p.proposed_connection || p.custom_connection) return p.proposed_connection || p.custom_connection;
+            const rawAlign = p.alignment || '';
+            const alignClean = cleanAlignment(rawAlign);
+            const textLower = (rawAlign + ' ' + (p.lab || '') + ' ' + (p.department || '')).toLowerCase();
+            const generativeSignal = ['generative', 'diffusion', 'audio', 'speech', 'music', 'multimodal', 'foundation model', 'flow matching'].some(k => textLower.includes(k));
+            const languageSignal = ['language model', 'llm', 'nlp', 'non-autoregressive', 'sequence', 'text', 'speech', 'discrete', 'translation', 'summarization'].some(k => textLower.includes(k));
+            const distributedSignal = ['federated', 'fédéré', 'privacy', 'distributed', 'distribué', 'decentralized', 'non-iid'].some(k => textLower.includes(k));
+            const medicalSignal = ['medical imag', 'medical imaging', 'medical', 'médical', 'santé', 'oncolog', 'mri', 'x-ray', 'radiolog', 'clinique', 'hospital', 'disease', 'clinical', 'pathology', 'biomedical'].some(k => textLower.includes(k));
+
+            if (isFrench) {
+                if (languageSignal) {
+                    return `Vos travaux en ${alignClean} rejoignent directement les miens. Avec PyTorch, j'ai entraîné DiffusionBERT et LLaDA (~125M paramètres) et conçu un décodage par blocs compressant le débruitage de 512 à 60 étapes, avec un gain mesuré de 1,54× en temps mur-à-mur.`;
+                } else if (generativeSignal) {
+                    return `Vos travaux sur ${alignClean} rejoignent mes expérimentations : j'entraîne sous PyTorch des DDPM, des flux Multi-Scale RealNVP et des échantillonneurs guidés par énergie.`;
+                } else if (distributedSignal) {
+                    return `Vos recherches en ${alignClean} rejoignent mes travaux en apprentissage distribué. J'ai construit un système fédéré à 4 clients sous Flower/TensorFlow et conçu une agrégation par perte de validation inverse dépassant FedAvg de +0,6% Macro-F1 sur des clients non-IID.`;
+                } else if (medicalSignal) {
+                    return `Vos travaux en ${alignClean} rejoignent directement mon projet d'IA santé : un modèle SE-ResNet50V2 atteignant 90,4% de précision pour le diagnostic sur radiographies thoraciques, entraîné dans un pipeline fédéré à 4 clients sous Flower/TensorFlow.`;
+                } else {
+                    return `Vos travaux en ${alignClean} ont retenu mon attention. Mon parcours couvre les modèles de diffusion discrets et continus ainsi que des systèmes fédérés opérationnels, et je pourrais contribuer rapidement à un projet pertinent.`;
+                }
+            } else {
+                if (languageSignal) {
+                    return `Your work on ${alignClean} connects directly to mine. Using PyTorch, I trained DiffusionBERT- and LLaDA-scale models (~125M parameters) and designed blockwise decoding that compresses denoising from 512 to 60 steps, with a measured 1.54x end-to-end wall-clock speedup.`;
+                } else if (generativeSignal) {
+                    return `Your work on ${alignClean} aligns closely with my experiments: I train DDPMs, Multi-Scale RealNVP normalizing flows, and energy-guided samplers end-to-end in PyTorch.`;
+                } else if (distributedSignal) {
+                    return `Your work on ${alignClean} connects to my distributed ML research. I built a 4-client Flower/TensorFlow federated system and designed inverse validation-loss aggregation that outperforms FedAvg by +0.6% Macro-F1 on non-IID clients.`;
+                } else if (medicalSignal) {
+                    return `Your work on ${alignClean} relates directly to my healthcare AI project: an SE-ResNet50V2 model reaching 90.4% accuracy for chest X-ray diagnosis, trained inside a 4-client federated pipeline built on Flower/TensorFlow.`;
+                } else {
+                    return `Your work on ${alignClean} caught my attention. My background spans discrete and continuous diffusion models as well as working federated-learning systems, so I could contribute to a relevant project quickly.`;
+                }
+            }
+        }
+
+        async function generateEmail() {
+            const select = document.getElementById('email-prof-select');
+            const id = select ? parseInt(select.value) : null;
+            const baseProfessor = (window.PROFESSORS || []).find(x => x.id === id);
+            const crm = state[String(id)] || {};
+            const p = baseProfessor ? {
+                ...baseProfessor,
+                proposed_connection: crm.proposedConnection || baseProfessor.proposed_connection,
+                evidence_url: crm.evidenceUrl || baseProfessor.evidence_url,
+                recent_paper_url: crm.recentPaperUrl || baseProfessor.recent_paper_url,
+                timezone: crm.timezone || baseProfessor.timezone
+            } : null;
+            const container = document.getElementById('email-output');
+            if (!container) return;
+
+            if (!p) {
+                container.textContent = 'Select a professor to preview high-conversion cold outreach.';
+                return;
+            }
+
+            const language = document.getElementById('email-lang')?.value || 'auto';
+            const purpose = document.getElementById('email-template')?.value || 'pfe';
+            const customHook = (document.getElementById('email-custom-hook')?.value || '').trim();
+
+            // When served through LabCompass, Python is the single source of
+            // truth for routing, subjects, metrics, and follow-up copy. This
+            // prevents the browser preview from drifting from the sent email.
+            if (purpose !== 'phd' && window.__LABCOMPASS_TOKEN__ && window.__LABCOMPASS_TOKEN__ !== 'LABCOMPASS_SESSION_TOKEN') {
+                try {
+                    const previewProfessor = { ...p, custom_hook: customHook || undefined };
+                    const savedConnection = (previewProfessor.proposed_connection || '').trim();
+                    if (savedConnection && !/[.!?]/.test(savedConnection) && savedConnection.split(/\s+/).length < 16) {
+                        previewProfessor.custom_hook = previewProfessor.custom_hook || savedConnection;
+                        delete previewProfessor.proposed_connection;
+                    }
+                    const response = await fetch('/api/preview', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ professor: previewProfessor, purpose, language })
+                    });
+                    const result = await response.json();
+                    if (!response.ok || !result.ok) throw new Error(result.error || 'Preview failed');
+                    const wordCount = result.body.trim().split(/\s+/).filter(Boolean).length;
+                    const findings = [];
+                    if (wordCount > 145) findings.push(`Long draft (${wordCount} words)`);
+                    if (!(p.evidence_url || p.recent_paper_url || p.website)) findings.push('Add a recent paper or evidence URL before sending');
+                    if (!state[String(id)]?.proposedConnection && p.tier === 'S') findings.push('Tier S: review the connection manually');
+                    const quality = document.getElementById('email-quality');
+                    if (quality) quality.innerHTML = findings.length
+                        ? `<div style="padding:.65rem .8rem;border:1px solid rgba(251,146,60,.45);background:rgba(251,146,60,.10);color:#fdba74;border-radius:7px;font-size:.78rem">⚠️ ${findings.join(' · ')}</div>`
+                        : `<div style="padding:.65rem .8rem;border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.08);color:#6ee7b7;border-radius:7px;font-size:.78rem">✓ Python-verified draft (${wordCount} words)</div>`;
+                    container.textContent = `Subject: ${result.subject}\n\n${result.body}`;
+                    const info = document.getElementById('email-target-info');
+                    if (info) info.textContent = `${p.name} · ${p.university} · ${wordCount} words · dispatcher preview`;
+                    return;
+                } catch (error) {
+                    const status = document.getElementById('dispatcher-status');
+                    if (status) status.textContent = `Preview fallback active: ${error.message}`;
+                }
+            }
+
+            const autoFrench = (p.country === 'France') ||
+                             (p.country === 'Canada' && (p.university.includes('Montréal') || p.university.includes('Laval') || p.university.includes('Sherbrooke') || p.university.includes('Polytechnique') || p.university.includes('ÉTS') || p.university.includes('UQAM') || p.university.includes('Moncton') || p.university.includes('Mila')));
+            const isFrench = language === 'fr' || (language === 'auto' && autoFrench);
+
+            const lastName = p.name ? p.name.split(' ').pop() : 'Professor';
+            let track = p.track || 'A';
+            if (track === 'AB') {
+                const focus = `${p.alignment || ''} ${p.lab || ''}`.toLowerCase();
+                const aLead = ['language model', 'llm', 'nlp', 'non-autoregressive', 'sequence', 'text', 'speech', 'discrete', 'generative', 'diffusion', 'audio', 'music', 'multimodal', 'foundation model', 'flow matching'].some(k => focus.includes(k));
+                const bLead = ['federated', 'medical', 'clinical', 'health', 'privacy', 'distributed', 'non-iid'].some(k => focus.includes(k));
+                track = aLead ? 'A' : (bLead ? 'B' : 'A');
+            }
+            const smartConn = customHook
+                ? (isFrench
+                    ? `Vos travaux sur ${customHook} font écho à mes recherches. Je pourrais contribuer à un projet pertinent en mettant à profit mes implémentations sous PyTorch et Flower.`
+                    : `Your work on ${customHook} connects directly to my research. I could contribute to a relevant project using my PyTorch and Flower implementations.`)
+                : buildSmartConnection(p, isFrench);
+            const evidence = p.evidence_url || p.recent_paper_url;
+            const evidenceLine = evidence ? (isFrench ? `\nDétails de recherche : ${evidence}` : `\nResearch details: ${evidence}`) : '';
+            let subject = '';
+            let emailBody = '';
+
+            if (isFrench) {
+                if (track === 'B') {
+                    subject = `Candidature Stage PFE Recherche — Apprentissage Fédéré & Vision Médicale — Dès février 2027`;
+                } else {
+                    subject = `Candidature Stage PFE Recherche — Modèles de Diffusion & IA Générative — Dès février 2027`;
+                }
+
+                emailBody = `Madame, Monsieur le Professeur ${lastName},
+
+Je suis Omar Safi, étudiant en cycle d'ingénieur en informatique à l'ISIMS (Tunisie, promotion 2027). Je cherche un projet de stage de fin d'études (PFE) financé d'au moins 4 mois au sein de votre équipe à ${p.university}, à partir de février 2027 ou ultérieurement, avec l'objectif de poursuivre ensuite en doctorat financé.
+
+${smartConn}
+
+Mon profil pourrait-il correspondre à un projet en cours ou à venir dans votre groupe ?${evidenceLine}
+
+CV joint.
+
+Merci pour votre considération.
+
+Bien cordialement,
+
+Omar Safi
+Élève-Ingénieur en Informatique — ISIMS Sfax, Tunisie
+Email : omarsafi.contact@gmail.com`;
+            } else {
+                if (track === 'B') {
+                    subject = `Final-Year Research Internship (PFE) — Federated Learning & Medical AI — Available from Feb. 2027 onward`;
+                } else {
+                    subject = `Final-Year Research Internship (PFE) — Diffusion Models & Generative AI — Available from Feb. 2027 onward`;
+                }
+
+                emailBody = `Dear Professor ${lastName},
+
+I am Omar Safi, a Computer Science Engineering student at ISIMS, Tunisia, graduating in 2027. I am seeking a funded end-of-studies internship project (PFE) in your group at ${p.university}, for at least four months from February 2027 onward, with the goal of pursuing a funded PhD after the internship.
+
+${smartConn}
+
+Could my background fit an ongoing or upcoming project in your group?${evidenceLine}
+
+I have attached my CV.
+
+Thank you for your consideration.
+
+Best regards,
+
+Omar Safi
+Computer Science Engineering — ISIMS Sfax, Tunisia
+Email: omarsafi.contact@gmail.com`;
+            }
+
+            if (purpose === 'followup') {
+                if (isFrench) {
+                    subject = `Re: Stage PFE Recherche — Dès février 2027 — Omar Safi`;
+                    emailBody = `Madame, Monsieur le Professeur ${lastName},
+
+Je me permets de revenir vers vous au sujet de mon message concernant un projet de stage de fin d'études (PFE) au sein de votre équipe à ${p.university}. Je reste disponible à partir de février 2027, pour au moins quatre mois, avec l'objectif de poursuivre ensuite en doctorat financé.
+
+Je recherche une opportunité de stage financée. Si aucun projet ne correspond à ce calendrier, je le comprendrai parfaitement.
+
+Bien cordialement,
+
+Omar Safi
+Élève-Ingénieur en Informatique — ISIMS Sfax, Tunisie
+Email : omarsafi.contact@gmail.com`;
+                } else {
+                    subject = `Re: Research Internship Inquiry — Available from Feb. 2027 — Omar Safi`;
+                    emailBody = `Dear Professor ${lastName},
+
+I wanted to follow up on my message regarding a funded end-of-studies internship project (PFE) in your group at ${p.university}. I remain available from February 2027 onward for at least four months, with the goal of pursuing a funded PhD after the internship.
+
+I am seeking a funded internship opportunity. If the timing or current project capacity is not suitable, I completely understand.
+
+Best regards,
+
+Omar Safi
+Computer Science Engineering — ISIMS Sfax, Tunisia
+Email: omarsafi.contact@gmail.com`;
+                }
+            } else if (purpose === 'phd') {
+                subject = `Prospective Researcher — ${track === 'B' ? 'Federated Learning & Medical AI' : 'Diffusion & Generative AI'} — Fall 2027`;
+                emailBody = isFrench
+                    ? `Madame, Monsieur le Professeur ${lastName},\n\nJe suis Omar Safi, étudiant en cycle d'ingénieur en informatique à l'ISIMS (Tunisie, diplôme prévu en 2027). Je cherche un projet de stage de fin d'études (PFE) d'au moins quatre mois à partir de février 2027, avec l'objectif de poursuivre ensuite en doctorat financé.\n\n${smartConn}\n\nJe recherche une opportunité de stage financée. Mon profil pourrait-il correspondre à un projet actuel ou à venir dans votre groupe ?\n\nCV joint.\n\nBien cordialement,\n\nOmar Safi\nÉlève-Ingénieur en Informatique — ISIMS Sfax, Tunisie\nEmail : omarsafi.contact@gmail.com`
+                    : `Dear Professor ${lastName},\n\nI am Omar Safi, a Computer Science Engineering student at ISIMS, Tunisia, graduating in 2027. I am seeking a funded end-of-studies internship project (PFE) of at least four months from February 2027 onward, with the goal of pursuing a funded PhD after the internship.\n\n${smartConn}\n\nCould my background fit an ongoing or upcoming project in your group?\n\nCV attached.\n\nBest regards,\n\nOmar Safi\nComputer Science Engineering — ISIMS Sfax, Tunisia\nEmail: omarsafi.contact@gmail.com`;
+            }
+
+            const wordCount = emailBody.trim().split(/\s+/).filter(Boolean).length;
+            const quality = document.getElementById('email-quality');
+            if (quality) {
+                const hasEvidence = Boolean(evidence || p.website);
+                const findings = [];
+                if (wordCount > 145) findings.push(`Long draft (${wordCount} words)`);
+                if (!hasEvidence) findings.push('Add a recent paper or evidence URL before sending');
+                if (!state[String(id)]?.proposedConnection && p.tier === 'S') findings.push('Tier S: review the connection manually');
+                quality.innerHTML = findings.length
+                    ? `<div style="padding:.65rem .8rem;border:1px solid rgba(251,146,60,.45);background:rgba(251,146,60,.10);color:#fdba74;border-radius:7px;font-size:.78rem">⚠️ ${findings.join(' · ')}</div>`
+                    : `<div style="padding:.65rem .8rem;border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.08);color:#6ee7b7;border-radius:7px;font-size:.78rem">✓ Draft passes local quality checks (${wordCount} words)</div>`;
+            }
+            const output = document.getElementById('email-output');
+            if (output) output.textContent = `Subject: ${subject}\n\n${emailBody}`;
+            const info = document.getElementById('email-target-info');
+            if (info) info.textContent = `${p.name} · ${p.university} · ${wordCount} words`;
+
+            container.textContent = `Subject: ${subject}\n\n${emailBody}`;
+        }
+
+        function copyEmailToClipboard() {
+            const txt = document.getElementById('email-body-text') || document.getElementById('email-output');
+            if (txt) {
+                navigator.clipboard.writeText(txt.value || txt.textContent);
+                showToast('Email copied to clipboard');
+            }
+        }
+
+        function copyEmail() { copyEmailToClipboard(); }
+
+        function getSelectedProfessor() {
+            const id = parseInt(document.getElementById('email-prof-select')?.value || '', 10);
+            const base = (window.PROFESSORS || []).find(p => p.id === id);
+            if (!base) return null;
+            const crm = state[String(id)] || {};
+            return {
+                ...base,
+                evidence_url: crm.evidenceUrl || base.evidence_url,
+                recent_paper_url: crm.recentPaperUrl || base.recent_paper_url,
+                proposed_connection: crm.proposedConnection || base.proposed_connection,
+                custom_hook: (document.getElementById('email-custom-hook')?.value || '').trim() || undefined,
+                timezone: crm.timezone || base.timezone,
+            };
+        }
+
+        function getGeneratedEmailText() {
+            const body = document.getElementById('email-body-text') || document.getElementById('email-body') || document.getElementById('email-output');
+            return body ? body.value : (document.getElementById('email-output')?.textContent || '');
+        }
+
+        function openMailClient() {
+            const p = getSelectedProfessor();
+            if (!p) return showToast('Select a professor first');
+            const text = getGeneratedEmailText();
+            const lines = text.split('\n');
+            const subject = lines[0]?.replace(/^Subject:\s*/i, '') || '';
+            const body = lines.slice(2).join('\n');
+            window.location.href = `mailto:${p.email || ''}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            const id = String(p.id);
+            state[id] = Object.assign(state[id] || {}, { status: 'queued', draftSubject: subject, draftBody: body, lastDrafted: new Date().toISOString() });
+            saveState(); renderDashboard(); renderDirectory(); renderKanban();
+        }
+
+        async function sendViaLocalDispatcher() {
+            const p = getSelectedProfessor();
+            if (!p) return showToast('Select a professor first');
+            const text = getGeneratedEmailText();
+            const lines = text.split('\n');
+            const subject = lines[0]?.replace(/^Subject:\s*/i, '') || '';
+            const body = lines.slice(2).join('\n');
+            const quality = document.getElementById('email-quality')?.textContent || '';
+            if (!confirm(`Send this approved draft to ${p.name} <${p.email}>?\n\n${quality}`)) return;
+            const status = document.getElementById('dispatcher-status');
+            if (status) status.textContent = 'Local dispatcher: sending...';
+            try {
+                if (!window.__LABCOMPASS_TOKEN__ || window.__LABCOMPASS_TOKEN__ === 'LABCOMPASS_SESSION_TOKEN') {
+                    throw new Error('dispatcher token unavailable — open the CRM via labcompass_server.py');
+                }
+                await fetch('/api/health').then(r => r.json());
+                const response = await fetch('/api/send', { method:'POST', headers:{'Content-Type':'application/json','X-LabCompass-Token': window.__LABCOMPASS_TOKEN__}, body:JSON.stringify({
+                    confirm_send: true, professor: p, subject, body
+                })});
+                const result = await response.json();
+                if (!response.ok || !result.ok) throw new Error(result.error || 'Send failed');
+                state[String(p.id)] = Object.assign(state[String(p.id)] || {}, { status:'sent', lastContact:new Date().toISOString(), nextFollowUp:new Date(Date.now()+10*86400000).toISOString() });
+                saveState(); renderDashboard(); renderDirectory(); renderKanban(); renderTimeline();
+                if (status) status.textContent = `Local dispatcher: sent to ${p.email}`;
+                showToast('Email sent and CRM updated');
+            } catch (error) {
+                if (status) status.textContent = `Local dispatcher unavailable: ${error.message}`;
+                showToast(`Local send failed: ${error.message}`);
+            }
+        }
+
+        function markAsSentAndSchedule() {
+            const p = getSelectedProfessor();
+            if (!p) return showToast('Select a professor first');
+            const id = String(p.id);
+            const follow = new Date(); follow.setDate(follow.getDate() + 10);
+            state[id] = Object.assign(state[id] || {}, { status: 'sent', lastContact: new Date().toISOString(), nextFollowUp: follow.toISOString(), draftBody: getGeneratedEmailText() });
+            saveState(); renderDashboard(); renderDirectory(); renderKanban(); renderTimeline();
+            showToast(`Marked sent. Follow-up scheduled for ${follow.toLocaleDateString()}`);
+        }
+
+        function setHook(value) {
+            const id = parseInt(document.getElementById('email-prof-select')?.value || '', 10);
+            if (!id) return showToast('Select a professor first');
+            const input = document.getElementById('email-custom-hook');
+            if (input) input.value = value;
+            generateEmail();
+        }
+
+        function showToast(message) {
+            const el = document.getElementById('toast-container');
+            if (!el) return alert(message);
+            const toast = document.createElement('div'); toast.className='toast'; toast.textContent=message; el.appendChild(toast);
+            setTimeout(() => toast.remove(), 2600);
+        }
+
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+            document.getElementById(tabId)?.classList.add('active');
+            document.querySelector(`.tab-btn[data-tab="${tabId}"]`)?.classList.add('active');
+        }
+
+        function renderKanban() {
+            const board = document.getElementById('kanban-board');
+            if (!board) return;
+            board.innerHTML = '';
+
+            const columns = [
+                { key: 'not_contacted', title: 'Not Contacted' },
+                { key: 'queued', title: 'Queued for Outreach' },
+                { key: 'sent', title: 'Contacted (Sent)' },
+                { key: 'opened', title: 'Viewed / Read' },
+                { key: 'replied_positive', title: 'Positive Replies' },
+                { key: 'interview', title: 'Interviews' },
+                { key: 'offer', title: 'Offers 🎉' }
+            ];
+
+            columns.forEach(col => {
+                const colEl = document.createElement('div');
+                colEl.className = 'kanban-col';
+                
+                const profsInCol = (window.PROFESSORS || []).filter(p => {
+                    const s = state[String(p.id)] || { status: 'not_contacted' };
+                    return s.status === col.key;
+                });
+
+                colEl.innerHTML = `
+                    <div class="kanban-col-header">
+                        <span>${col.title}</span>
+                        <span class="kanban-count">${profsInCol.length}</span>
+                    </div>
+                    <div class="kanban-cards">
+                        ${profsInCol.slice(0, 30).map(p => `
+                            <div class="kanban-card">
+                                <div style="font-weight:600; font-size:0.85rem;">${p.name}</div>
+                                <div style="font-size:0.75rem; color:var(--text-muted);">${p.university} (${COUNTRY_FLAGS[p.country] || p.country})</div>
+                                <div style="display:flex; justify-content:space-between; margin-top:0.4rem;">
+                                    <span class="badge badge-track-${p.track.toLowerCase()}">Track ${p.track}</span>
+                                    <span class="badge badge-${p.tier.toLowerCase()}">Tier ${p.tier}</span>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                board.appendChild(colEl);
+            });
+        }
+
+        function renderTimeline() {
+            const list = document.getElementById('timeline-list');
+            if (!list) return;
+            list.innerHTML = '';
+
+            const activeContacts = (window.PROFESSORS || []).filter(p => {
+                const s = state[String(p.id)] || {};
+                return s.status && s.status !== 'not_contacted';
+            });
+
+            if (activeContacts.length === 0) {
+                list.innerHTML = '<div style="color:var(--text-muted); text-align:center; padding:2rem;">No outreach activity logged yet. Start contacting professors from the Prospects directory!</div>';
+                return;
+            }
+
+            activeContacts.forEach(p => {
+                const s = state[String(p.id)];
+                const item = document.createElement('div');
+                item.className = 'timeline-item';
+                item.innerHTML = `
+                    <div style="font-weight:600;">${p.name} — ${p.university}</div>
+                    <div style="font-size:0.8rem; color:var(--text-muted);">Status: ${STATUSES[s.status]?.label || s.status} | Last Contact: ${s.lastContact ? new Date(s.lastContact).toLocaleDateString() : 'Recent'}</div>
+                `;
+                list.appendChild(item);
+            });
+        }
+
+        function importData(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const imported = JSON.parse(e.target.result);
+                    state = imported && imported.state ? imported.state : (Array.isArray(imported) ? imported : {});
+                    if (imported && Array.isArray(imported.professors)) {
+                        imported.professors.forEach(p => {
+                            const id = String(p.id);
+                            state[id] = Object.assign(state[id] || {}, p);
+                        });
+                    }
+                    saveState();
+                    renderDashboard();
+                    renderDirectory();
+                    renderKanban();
+                    renderTimeline();
+                    alert('State imported successfully!');
+                } catch (err) {
+                    alert('Invalid JSON file.');
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function openSpotlight() {
+            const modal = document.getElementById('spotlight-modal');
+            modal?.classList.add('active');
+            document.getElementById('spotlight-input')?.focus();
+            renderSpotlightResults();
+        }
+
+        function handleSpotlightOverlayClick(event) {
+            if (event.target.id === 'spotlight-modal') document.getElementById('spotlight-modal')?.classList.remove('active');
+        }
+
+        function renderSpotlightResults() {
+            const term = (document.getElementById('spotlight-input')?.value || '').toLowerCase().trim();
+            const results = (window.PROFESSORS || []).filter(p => !term || `${p.name} ${p.university} ${p.alignment} ${p.track}`.toLowerCase().includes(term)).slice(0, 12);
+            const el = document.getElementById('spotlight-results');
+            if (!el) return;
+            el.innerHTML = results.map(p => `<button class="spotlight-result" onclick="document.getElementById('spotlight-modal').classList.remove('active');quickSelectProfForEmail(${p.id})"><strong>${p.name}</strong><span>${p.university} · Track ${p.track}</span></button>`).join('') || '<div style="padding:1rem;color:var(--text-muted)">No matches</div>';
+        }
+
+        function resetData() {
+            if (!confirm('Reset all local CRM statuses and notes? This cannot be undone.')) return;
+            state = {};
+            storage.remove('labcompass_state');
+            initData();
+            showToast('CRM state reset');
+        }
+
+        function exportData(format = 'json') {
+            const rows = (window.PROFESSORS || []).map(p => ({ ...p, ...(state[String(p.id)] || {}) }));
+            let content, mime, filename;
+            if (format === 'csv') {
+                const keys = Array.from(new Set(rows.flatMap(row => Object.keys(row))));
+                const quote = value => `"${String(value ?? '').replace(/"/g, '""')}"`;
+                content = [keys.join(','), ...rows.map(row => keys.map(key => quote(row[key])).join(','))].join('\n');
+                mime = 'text/csv'; filename = `labcompass_${new Date().toISOString().slice(0,10)}.csv`;
+            } else {
+                content = JSON.stringify({ exportedAt: new Date().toISOString(), professors: rows }, null, 2);
+                mime = 'application/json'; filename = `labcompass_backup_${new Date().toISOString().slice(0,10)}.json`;
+            }
+            const url = URL.createObjectURL(new Blob([content], {type:mime}));
+            const link = document.createElement('a'); link.href=url; link.download=filename; link.click(); URL.revokeObjectURL(url);
+        }
+
+        document.addEventListener('keydown', event => {
+            if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); openSpotlight(); }
+            if (event.key === 'Escape') document.getElementById('spotlight-modal')?.classList.remove('active');
+        });
+
+        fetch('/api/health').then(r => r.json()).then(info => {
+            const status = document.getElementById('dispatcher-status');
+            if (status) status.textContent = info.smtp_configured ? 'Local dispatcher: ready (SMTP configured)' : 'Local dispatcher: running, SMTP credentials not configured';
+        }).catch(() => {
+            const status = document.getElementById('dispatcher-status');
+            if (status) status.textContent = 'Local dispatcher: start labcompass_server.py to enable local send';
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.tab-btn[data-tab]').forEach(button => {
+                button.addEventListener('click', () => showTab(button.dataset.tab));
+            });
+            initData();
+        });
+    </script>
+
+    <!-- Quick Notes Modal -->
+    <div class="modal-overlay" id="notes-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>📝 Quick Notes & CRM Status</h3>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div style="margin-bottom:1rem;">
+                <strong id="modal-prof-name" style="font-size:1.1rem; color:var(--accent-primary);"></strong><br>
+                <span id="modal-prof-uni" style="color:var(--text-secondary); font-size:0.85rem;"></span>
+            </div>
+            <div class="form-group full-width">
+                <label>Notes & Follow-up Details</label>
+                <textarea id="modal-notes-textarea" rows="4" placeholder="Enter notes about interactions, paper references, follow-up dates..."></textarea>
+            </div>
+            <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
+                <button type="button" class="btn" onclick="closeModal()">Cancel</button>
+                <button type="button" class="btn btn-primary" id="modal-save-btn">Save Notes</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

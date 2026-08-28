@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Automated Defect Classification in Aerospace X-ray Images Using CNNs",
+ "short": "Automated Defect Classification in Aerospace X",
+ "year": 2025,
+ "url": "https://doi.org/10.58286/31418",
+ "doi": "10.58286/31418",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

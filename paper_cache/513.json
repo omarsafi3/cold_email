@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Pix2Video: Video Editing using Image Diffusion",
+ "short": "Pix2Video",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/iccv51070.2023.02121",
+ "doi": "10.1109/iccv51070.2023.02121",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

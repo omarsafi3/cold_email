@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "MambaPanoptic: A Vision Mamba-based Structured State Space Framework for Panoptic Segmentation",
+ "short": "MambaPanoptic",
+ "year": 2026,
+ "url": "https://doi.org/10.5194/isprs-annals-xi-2-2026-225-2026",
+ "doi": "10.5194/isprs-annals-xi-2-2026-225-2026",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

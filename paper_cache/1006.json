@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Utilizing Language Models for Energy Load Forecasting",
+ "short": "Utilizing Language Models for Energy Load Forecasting",
+ "year": 2023,
+ "url": "https://doi.org/10.1145/3600100.3623730",
+ "doi": "10.1145/3600100.3623730",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

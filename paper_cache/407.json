@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "NeuralFlix: A Simple While Effective Framework for Semantic Decoding of Videos from Non-invasive Brain Recordings",
+ "short": "NeuralFlix",
+ "year": 2025,
+ "url": "https://doi.org/10.1609/aaai.v39i7.32762",
+ "doi": "10.1609/aaai.v39i7.32762",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

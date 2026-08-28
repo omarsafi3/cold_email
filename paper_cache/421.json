@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "TSegLab: Multi-stage 3D dental scan segmentation and labeling",
+ "short": "TSegLab",
+ "year": 2024,
+ "url": "https://doi.org/10.1016/j.compbiomed.2024.109535",
+ "doi": "10.1016/j.compbiomed.2024.109535",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

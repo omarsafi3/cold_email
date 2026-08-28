@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Benchmarking of AI and Radiologists for Indeterminate Lung Nodule Malignancy Risk Estimation at Screening CT: The LUNA25 Challenge",
+ "short": "Benchmarking of AI and Radiologists for Indeterminate Lung Nodule Malignancy",
+ "year": 2026,
+ "url": "https://doi.org/10.1148/ryai.260179",
+ "doi": "10.1148/ryai.260179",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

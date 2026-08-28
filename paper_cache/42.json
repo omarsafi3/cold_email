@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "A multimodal multitask deep learning model for predicting stroke lesion and functional outcomes using 4D CTP imaging and clinical metadata",
+ "short": "A multimodal multitask deep learning model for predicting stroke lesion",
+ "year": 2025,
+ "url": "https://doi.org/10.1038/s41598-025-21945-z",
+ "doi": "10.1038/s41598-025-21945-z",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

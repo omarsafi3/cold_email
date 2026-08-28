@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Sparse Non-Local CRF With Applications",
+ "short": "Sparse Non",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/tpami.2024.3474468",
+ "doi": "10.1109/tpami.2024.3474468",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

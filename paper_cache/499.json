@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "STen: Productive and Efficient Sparsity in PyTorch",
+ "short": "STen",
+ "year": 2026,
+ "url": "https://doi.org/10.1145/3815424",
+ "doi": "10.1145/3815424",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

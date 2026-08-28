@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Your ViT is Secretly an Image Segmentation Model",
+ "short": "Your ViT is Secretly an Image Segmentation Model",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/cvpr52734.2025.02356",
+ "doi": "10.1109/cvpr52734.2025.02356",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

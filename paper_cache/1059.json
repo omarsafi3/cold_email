@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Fovea Stacking: Imaging with Dynamic Localized Aberration Correction",
+ "short": "Fovea Stacking",
+ "year": 2025,
+ "url": "https://doi.org/10.1145/3763278",
+ "doi": "10.1145/3763278",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

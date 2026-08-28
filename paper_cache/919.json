@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "PC-MoE: memory-efficient and privacy-preserving collaborative training for Mixture-of-Experts LLMs",
+ "short": "PC",
+ "year": 2026,
+ "url": "https://doi.org/10.1007/s10994-025-06901-2",
+ "doi": "10.1007/s10994-025-06901-2",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

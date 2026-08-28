@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Gen3DEval: Using vLLMs for Automatic Evaluation of Generated 3D Objects",
+ "short": "Gen3DEval",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/cvpr52734.2025.01729",
+ "doi": "10.1109/cvpr52734.2025.01729",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

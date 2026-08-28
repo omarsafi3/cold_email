@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Impact on Cost and Expert Time of Data-Efficient Deep Learning for Medical Image Segmentation",
+ "short": "Impact on Cost and Expert Time of Data",
+ "year": 2026,
+ "url": "https://doi.org/10.1148/ryai.250200",
+ "doi": "10.1148/ryai.250200",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

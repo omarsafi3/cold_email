@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "From Bytes to Ideas: Language Modeling with Autoregressive U-Nets",
+ "short": "From Bytes to Ideas",
+ "year": 2025,
+ "url": "https://doi.org/10.52202/085713-3144",
+ "doi": "10.52202/085713-3144",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

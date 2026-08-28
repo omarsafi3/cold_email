@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Deep learning detection of acute and sub-acute lesion activity from single-timepoint conventional brain MRI in multiple sclerosis",
+ "short": "Deep learning detection of acute and sub",
+ "year": 2025,
+ "url": "https://doi.org/10.1016/j.media.2025.103619",
+ "doi": "10.1016/j.media.2025.103619",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "SciML/DifferentialEquations.jl: v8.1.0",
+ "short": "SciML/DifferentialEquations.jl",
+ "year": 2026,
+ "url": "https://doi.org/10.5281/zenodo.22072346",
+ "doi": "10.5281/zenodo.22072346",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

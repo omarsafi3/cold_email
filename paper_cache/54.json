@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+ "short": "Sleeper Agents",
+ "year": 2024,
+ "url": "https://doi.org/10.48550/arxiv.2401.05566",
+ "doi": "10.48550/arxiv.2401.05566",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

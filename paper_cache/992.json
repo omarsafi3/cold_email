@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Temporally Consistent Unbalanced Optimal Transport for Unsupervised Action Segmentation",
+ "short": "Temporally Consistent Unbalanced Optimal Transport for Unsupervised Action Segmentation",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/cvpr52733.2024.01385",
+ "doi": "10.1109/cvpr52733.2024.01385",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

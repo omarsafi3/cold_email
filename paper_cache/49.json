@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Can we generate portable representations for clinical time series data using LLMs?",
+ "short": "Can we generate portable representations for clinical time series data",
+ "year": 2026,
+ "url": "https://arxiv.org/abs/2603.23987",
+ "doi": "",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

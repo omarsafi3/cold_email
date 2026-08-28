@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Multiway Point Cloud Mosaicking with Diffusion and Global Optimization",
+ "short": "Multiway Point Cloud Mosaicking with Diffusion and Global Optimization",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/cvpr52733.2024.01969",
+ "doi": "10.1109/cvpr52733.2024.01969",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

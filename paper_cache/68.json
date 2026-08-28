@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Emergent temporal abstractions in autoregressive models enable hierarchical reinforcement learning",
+ "short": "Emergent temporal abstractions in autoregressive models enable hierarchical reinforcement learning",
+ "year": 2025,
+ "url": "http://arxiv.org/abs/2512.20605",
+ "doi": "",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

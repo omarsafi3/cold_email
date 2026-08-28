@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "DC-Instruct: An Effective Framework for Generative Multi-intent Spoken Language Understanding",
+ "short": "DC",
+ "year": 2024,
+ "url": "https://doi.org/10.18653/v1/2024.emnlp-main.804",
+ "doi": "10.18653/v1/2024.emnlp-main.804",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "generative modeling",
+ "area_fr": "la modélisation générative",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Nearest Neighbour Score Estimators for Diffusion Generative Models",
+ "short": "Nearest Neighbour Score Estimators for Diffusion Generative Models",
+ "year": 2024,
+ "url": "https://doi.org/10.48550/arxiv.2402.08018",
+ "doi": "10.48550/arxiv.2402.08018",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

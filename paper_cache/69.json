@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Persistent Instability in LLM’s Personality Measurements: Effects of Scale, Reasoning, and Conversation History",
+ "short": "Persistent Instability in LLM’s Personality Measurements",
+ "year": 2026,
+ "url": "https://doi.org/10.1609/aaai.v40i44.41133",
+ "doi": "10.1609/aaai.v40i44.41133",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

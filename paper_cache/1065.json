@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Diff-ElasticImpute: Fuzzy Membership-Guided Denoising Diffusion Probabilistic Model for Sparse Village Metadata Reconstruction",
+ "short": "Diff",
+ "year": 2026,
+ "url": "https://doi.org/10.1109/icaim69488.2026.11601935",
+ "doi": "10.1109/icaim69488.2026.11601935",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

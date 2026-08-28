@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Towards contrast- and pathology-agnostic clinical fetal brain MRI segmentation using SynthSeg",
+ "short": "Towards contrast",
+ "year": 2026,
+ "url": "https://doi.org/10.1016/j.neuroimage.2026.121729",
+ "doi": "10.1016/j.neuroimage.2026.121729",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

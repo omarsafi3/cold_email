@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Expert-Guided LLM Reasoning for Battery Discovery: From AI-Driven Hypothesis to Synthesis and Characterization",
+ "short": "Expert",
+ "year": 2025,
+ "url": "https://doi.org/10.48550/arxiv.2507.16110",
+ "doi": "10.48550/arxiv.2507.16110",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

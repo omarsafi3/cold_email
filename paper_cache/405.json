@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Generative Kernel Spectral Clustering",
+ "short": "Generative Kernel Spectral Clustering",
+ "year": 2025,
+ "url": "https://doi.org/10.48550/arxiv.2502.02185",
+ "doi": "10.48550/arxiv.2502.02185",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "generative modeling",
+ "area_fr": "la modélisation générative",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Discovering and decoding latent mean-field structure with variational autoencoders",
+ "short": "Discovering and decoding latent mean",
+ "year": 2026,
+ "url": "https://doi.org/10.21203/rs.3.rs-10327289/v1",
+ "doi": "10.21203/rs.3.rs-10327289/v1",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

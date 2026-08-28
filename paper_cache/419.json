@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Deep clustering for abdominal organ classification in ultrasound imaging",
+ "short": "Deep clustering for abdominal organ classification in ultrasound imaging",
+ "year": 2023,
+ "url": "https://doi.org/10.1117/1.jmi.10.3.034502",
+ "doi": "10.1117/1.jmi.10.3.034502",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

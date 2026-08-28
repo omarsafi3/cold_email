@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Toward Double-Layer Data Privacy in Communication-Efficient Hierarchical Federated Learning: A Client Sampling Approach",
+ "short": "Toward Double",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/jsac.2025.3636844",
+ "doi": "10.1109/jsac.2025.3636844",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

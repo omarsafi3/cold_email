@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "In silico generation of gene expression profiles using diffusion models",
+ "short": "In silico generation of gene expression profiles using diffusion models",
+ "year": 2026,
+ "url": "https://doi.org/10.1186/s12859-026-06470-8",
+ "doi": "10.1186/s12859-026-06470-8",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

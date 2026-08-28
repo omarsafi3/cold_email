@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Large-Scale Pre-Training for Grounded Video Caption Generation",
+ "short": "Large",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/iccv51701.2025.02265",
+ "doi": "10.1109/iccv51701.2025.02265",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

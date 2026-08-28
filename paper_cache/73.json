@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Clinical-ComBAT: a diffusion-weighted MRI harmonization method for clinical applications",
+ "short": "Clinical",
+ "year": 2025,
+ "url": "https://doi.org/10.48550/arxiv.2511.04871",
+ "doi": "10.48550/arxiv.2511.04871",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "EMG-BIDS: an extension to the Brain Imaging Data Structure for electromyography",
+ "short": "EMG",
+ "year": 2026,
+ "url": "https://doi.org/10.64898/2026.07.21.739911",
+ "doi": "10.64898/2026.07.21.739911",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

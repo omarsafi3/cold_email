@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "FuseCap: Leveraging Large Language Models for Enriched Fused Image Captions",
+ "short": "FuseCap",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/wacv57701.2024.00559",
+ "doi": "10.1109/wacv57701.2024.00559",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

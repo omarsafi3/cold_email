@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "From Signals to Structure: How Memory Architecture Drives Language Emergence in LLM Agents",
+ "short": "From Signals to Structure",
+ "year": 2026,
+ "url": "https://arxiv.org/abs/2607.00233",
+ "doi": "",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

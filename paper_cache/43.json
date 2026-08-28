@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "MedShapeNet – a large-scale dataset of 3D medical shapes for computer vision",
+ "short": "MedShapeNet",
+ "year": 2024,
+ "url": "https://doi.org/10.1515/bmt-2024-0396",
+ "doi": "10.1515/bmt-2024-0396",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

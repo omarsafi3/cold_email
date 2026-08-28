@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Optimal and Diffusion Transports in Machine Learning",
+ "short": "Optimal and Diffusion Transports in Machine Learning",
+ "year": 2026,
+ "url": "https://doi.org/10.1137/25m1803966",
+ "doi": "10.1137/25m1803966",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

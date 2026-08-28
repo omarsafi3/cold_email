@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "State Size Independent Statistical Error Bound for Discrete Diffusion Models",
+ "short": "State Size Independent Statistical Error Bound for Discrete Diffusion Models",
+ "year": 2025,
+ "url": "https://doi.org/10.52202/085713-4637",
+ "doi": "10.52202/085713-4637",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Secure Noise Sampling for Differentially Private Collaborative Learning",
+ "short": "Secure Noise Sampling for Differentially Private Collaborative Learning",
+ "year": 2025,
+ "url": "https://doi.org/10.1145/3719027.3744834",
+ "doi": "10.1145/3719027.3744834",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "generative modeling",
+ "area_fr": "la modélisation générative",
+ "track": "A"
+}

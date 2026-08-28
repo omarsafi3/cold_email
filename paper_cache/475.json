@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Accelerating Transformer Inference for Translation via Parallel Decoding",
+ "short": "Accelerating Transformer Inference for Translation via Parallel Decoding",
+ "year": 2023,
+ "url": "https://doi.org/10.18653/v1/2023.acl-long.689",
+ "doi": "10.18653/v1/2023.acl-long.689",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

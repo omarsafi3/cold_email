@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Flexiffusion: Training-Free Segment-Wise Neural Architecture Search for Efficient Diffusion Models",
+ "short": "Flexiffusion",
+ "year": 2025,
+ "url": "https://doi.org/10.1145/3746252.3761406",
+ "doi": "10.1145/3746252.3761406",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

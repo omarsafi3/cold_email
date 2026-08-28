@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Federated Partially Supervised Learning With Limited Decentralized Medical Images",
+ "short": "Federated Partially Supervised Learning With Limited Decentralized Medical Images",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/tmi.2022.3231017",
+ "doi": "10.1109/tmi.2022.3231017",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

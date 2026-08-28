@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Rethinking Link Prediction for Directed Graphs",
+ "short": "Rethinking Link Prediction for Directed Graphs",
+ "year": 2026,
+ "url": "https://doi.org/10.1109/tpami.2026.3688944",
+ "doi": "10.1109/tpami.2026.3688944",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

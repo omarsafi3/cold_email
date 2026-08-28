@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Towards Evaluating Explanations of Vision Transformers for Medical Imaging",
+ "short": "Towards Evaluating Explanations of Vision Transformers for Medical Imaging",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/cvprw59228.2023.00383",
+ "doi": "10.1109/cvprw59228.2023.00383",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

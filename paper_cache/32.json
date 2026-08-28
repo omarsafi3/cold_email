@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Cross-Task Generalization of Reinforcement Learning-Enhanced LLM Agents for Scalable Decision Frameworks",
+ "short": "Cross",
+ "year": 2026,
+ "url": "https://doi.org/10.71465/ajdsa3667",
+ "doi": "10.71465/ajdsa3667",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

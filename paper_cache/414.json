@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "CAHAL: Clinically Applicable resolution enHAncement for Low-resolution MRI scans",
+ "short": "CAHAL",
+ "year": 2026,
+ "url": "https://doi.org/10.48550/arxiv.2604.18781",
+ "doi": "10.48550/arxiv.2604.18781",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

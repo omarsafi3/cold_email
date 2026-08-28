@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "ReaderAdaptNet: modeling reader variability in breast imaging with reader-specific embeddings",
+ "short": "ReaderAdaptNet",
+ "year": 2026,
+ "url": "https://doi.org/10.1088/1361-6560/ae6227",
+ "doi": "10.1088/1361-6560/ae6227",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Bridging Signal Intelligence and Clinical Insight: A Comprehensive Review of Feature Engineering, Model Interpretability, and Machine Learning in Biomedical Signal Analysis",
+ "short": "Bridging Signal Intelligence and Clinical Insight",
+ "year": 2025,
+ "url": "https://doi.org/10.3390/app152212036",
+ "doi": "10.3390/app152212036",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

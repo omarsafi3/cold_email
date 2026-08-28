@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling",
+ "short": "GSQ",
+ "year": 2026,
+ "url": "https://arxiv.org/abs/2604.18556",
+ "doi": "",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

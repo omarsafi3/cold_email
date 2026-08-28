@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Generative Adversarial Post-Training Mitigates Reward Hacking in Live Human-AI Music Interaction",
+ "short": "Generative Adversarial Post",
+ "year": 2025,
+ "url": "https://doi.org/10.48550/arxiv.2511.17879",
+ "doi": "10.48550/arxiv.2511.17879",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "generative modeling",
+ "area_fr": "la modélisation générative",
+ "track": "A"
+}

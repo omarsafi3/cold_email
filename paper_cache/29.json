@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Using temporal GAN to translate the current CTP scan to follow-up MRI, for predicting final acute ischemic stroke lesions",
+ "short": "Using temporal GAN to translate the current CTP scan to",
+ "year": 2023,
+ "url": "https://doi.org/10.1117/12.2654069",
+ "doi": "10.1117/12.2654069",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification",
+ "short": "Faster 3D Gaussian Splatting Convergence via Structure",
+ "year": 2026,
+ "url": "https://doi.org/10.1145/3799902.3811212",
+ "doi": "10.1145/3799902.3811212",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

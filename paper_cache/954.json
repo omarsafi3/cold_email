@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "GSM-Plus: A Comprehensive Benchmark for Evaluating the Robustness of LLMs as Mathematical Problem Solvers",
+ "short": "GSM",
+ "year": 2024,
+ "url": "https://doi.org/10.18653/v1/2024.acl-long.163",
+ "doi": "10.18653/v1/2024.acl-long.163",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Scaling Low-Resource MT via Synthetic Data Generation with LLMs",
+ "short": "Scaling Low",
+ "year": 2025,
+ "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1408",
+ "doi": "10.18653/v1/2025.emnlp-main.1408",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "IMPaCT-Data: Assembling a federated network enabling large-scale analysis of Sensitive Biomedical Data at Spanish level",
+ "short": "IMPaCT",
+ "year": 2026,
+ "url": "https://doi.org/10.7490/f1000research.1120604.1",
+ "doi": "10.7490/f1000research.1120604.1",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

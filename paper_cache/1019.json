@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "RanPAC: Random Projections and Pre-trained Models for Continual Learning",
+ "short": "RanPAC",
+ "year": 2023,
+ "url": "https://doi.org/10.52202/075280-0526",
+ "doi": "10.52202/075280-0526",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Motion2VecSets: Non-Rigid Shape Reconstruction and Tracking With 4D Latent Set Diffusion",
+ "short": "Motion2VecSets",
+ "year": 2026,
+ "url": "https://doi.org/10.1109/tpami.2026.3680779",
+ "doi": "10.1109/tpami.2026.3680779",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

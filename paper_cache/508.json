@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "BEETL Competition 2021 Motor Imagery Dataset B — transfer learning benchmark",
+ "short": "BEETL Competition 2021 Motor Imagery Dataset B",
+ "year": 2026,
+ "url": "https://doi.org/10.82901/nemar.nm000274",
+ "doi": "10.82901/nemar.nm000274",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

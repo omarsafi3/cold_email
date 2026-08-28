@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Molecular Simulations with a Pretrained Neural Network and Universal Pairwise Force Fields",
+ "short": "Molecular Simulations with a Pretrained Neural Network and Universal Pairwise",
+ "year": 2024,
+ "url": "https://doi.org/10.26434/chemrxiv-2024-bdfr0",
+ "doi": "10.26434/chemrxiv-2024-bdfr0",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

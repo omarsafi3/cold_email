@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "CUNI-NL@IWSLT 2025: End-to-end Offline Speech Translation and Instruction Following with LLMs",
+ "short": "CUNI",
+ "year": 2025,
+ "url": "https://doi.org/10.18653/v1/2025.iwslt-1.28",
+ "doi": "10.18653/v1/2025.iwslt-1.28",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

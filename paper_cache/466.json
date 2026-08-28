@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Evaluating large language models for diagnostic reasoning from unstructured clinical narratives in epilepsy",
+ "short": "Evaluating large language models for diagnostic reasoning from unstructured clinical",
+ "year": 2026,
+ "url": "https://doi.org/10.1038/s43856-026-01653-z",
+ "doi": "10.1038/s43856-026-01653-z",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Rethinking Privacy in Medical Imaging AI: From Metadata and                     Pixel-Level Identification Risks to Federated Learning and Synthetic Data                     Challenges",
+ "short": "Rethinking Privacy in Medical Imaging AI",
+ "year": 2026,
+ "url": "https://doi.org/10.1148/ryai.250273",
+ "doi": "10.1148/ryai.250273",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

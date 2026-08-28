@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Federated Learning from Heterogeneous Data via Controlled Air Aggregation with Bayesian Estimation",
+ "short": "Federated Learning from Heterogeneous Data via Controlled Air Aggregation with",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/tsp.2024.3351469",
+ "doi": "10.1109/tsp.2024.3351469",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

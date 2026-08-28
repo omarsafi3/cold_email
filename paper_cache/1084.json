@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Synthetic Dataset Pre-training for Precision Medical Segmentation Using Vision Transformers",
+ "short": "Synthetic Dataset Pre",
+ "year": 2025,
+ "url": "https://doi.org/10.2352/ei.2025.37.12.hpci-176",
+ "doi": "10.2352/ei.2025.37.12.hpci-176",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

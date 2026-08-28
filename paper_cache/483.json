@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval",
+ "short": "Lost in Decoding? Reproducing and Stress",
+ "year": 2026,
+ "url": "https://doi.org/10.1145/3805712.3808567",
+ "doi": "10.1145/3805712.3808567",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

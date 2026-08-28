@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "DeepMultiConnectome: Deep multi-task prediction of structural connectomes directly from diffusion MRI tractography",
+ "short": "DeepMultiConnectome",
+ "year": 2026,
+ "url": "https://doi.org/10.1016/j.neuroimage.2026.121765",
+ "doi": "10.1016/j.neuroimage.2026.121765",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

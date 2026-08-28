@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "UltraSoundNeRF: Sonographic neural reflection field for novel view synthesis",
+ "short": "UltraSoundNeRF",
+ "year": 2026,
+ "url": "https://doi.org/10.1016/j.media.2026.104194",
+ "doi": "10.1016/j.media.2026.104194",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

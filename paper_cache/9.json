@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Improving Robustness and Reliability in Medical Image Classification With Latent-Guided Diffusion and Nested-Ensembles",
+ "short": "Improving Robustness and Reliability in Medical Image Classification With Latent",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/tmi.2025.3583974",
+ "doi": "10.1109/tmi.2025.3583974",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

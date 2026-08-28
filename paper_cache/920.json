@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "LLMs Leak Training Data Beyond Verbatim Memorization: Extraction via Membership Decoding",
+ "short": "LLMs Leak Training Data Beyond Verbatim Memorization",
+ "year": 2026,
+ "url": "https://doi.org/10.56553/popets-2026-0139",
+ "doi": "10.56553/popets-2026-0139",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

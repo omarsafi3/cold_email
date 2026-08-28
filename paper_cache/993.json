@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Probabilistic Attention for Sequential Recommendation",
+ "short": "Probabilistic Attention for Sequential Recommendation",
+ "year": 2024,
+ "url": "https://doi.org/10.1145/3637528.3671733",
+ "doi": "10.1145/3637528.3671733",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Meta-Personalizing Vision-Language Models to Find Named Instances in Video",
+ "short": "Meta",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/cvpr52729.2023.01833",
+ "doi": "10.1109/cvpr52729.2023.01833",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

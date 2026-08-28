@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules",
+ "short": "Fast",
+ "year": 2026,
+ "url": "https://doi.org/10.18653/v1/2026.findings-acl.1782",
+ "doi": "10.18653/v1/2026.findings-acl.1782",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "TRUSWorthy: toward clinically applicable deep learning for confident detection of prostate cancer in micro-ultrasound",
+ "short": "TRUSWorthy",
+ "year": 2025,
+ "url": "https://doi.org/10.1007/s11548-025-03335-y",
+ "doi": "10.1007/s11548-025-03335-y",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

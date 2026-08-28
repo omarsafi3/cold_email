@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion",
+ "short": "PiD",
+ "year": 2026,
+ "url": "https://doi.org/10.48550/arxiv.2605.23902",
+ "doi": "10.48550/arxiv.2605.23902",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

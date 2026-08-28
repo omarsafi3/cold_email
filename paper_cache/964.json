@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Improving performance fairness in federated learning for heterogeneous medical images",
+ "short": "Improving performance fairness in federated learning for heterogeneous medical images",
+ "year": 2025,
+ "url": "https://doi.org/10.1016/b978-0-44-323641-9.00016-9",
+ "doi": "10.1016/b978-0-44-323641-9.00016-9",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

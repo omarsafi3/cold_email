@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Federated Contrastive Diffusion Prototypes for Robust Private Learning",
+ "short": "Federated Contrastive Diffusion Prototypes for Robust Private Learning",
+ "year": 2026,
+ "url": "https://doi.org/10.1109/tifs.2026.3696206",
+ "doi": "10.1109/tifs.2026.3696206",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

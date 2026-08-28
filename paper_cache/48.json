@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Context-aware computer vision for chemical reaction state detection",
+ "short": "Context",
+ "year": 2026,
+ "url": "https://doi.org/10.1039/d5dd00346f",
+ "doi": "10.1039/d5dd00346f",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

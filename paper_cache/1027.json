@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Optimally Mitigating Backdoor Attacks in Federated Learning",
+ "short": "Optimally Mitigating Backdoor Attacks in Federated Learning",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/tdsc.2023.3320694",
+ "doi": "10.1109/tdsc.2023.3320694",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

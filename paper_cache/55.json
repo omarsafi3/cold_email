@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Clinical Camel: An Open Expert-Level Medical Language Model with Dialogue-Based Knowledge Encoding",
+ "short": "Clinical Camel",
+ "year": 2023,
+ "url": "https://doi.org/10.48550/arxiv.2305.12031",
+ "doi": "10.48550/arxiv.2305.12031",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

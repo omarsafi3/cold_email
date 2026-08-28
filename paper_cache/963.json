@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "LLMGA: Multimodal Large Language Model Based Generation Assistant",
+ "short": "LLMGA",
+ "year": 2024,
+ "url": "https://doi.org/10.1007/978-3-031-72920-1_22",
+ "doi": "10.1007/978-3-031-72920-1_22",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

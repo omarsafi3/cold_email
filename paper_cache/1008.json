@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "UniMRG: Refining Medical Semantic Understanding Across Modalities via LLM-Orchestrated Synergistic Evolution",
+ "short": "UniMRG",
+ "year": 2025,
+ "url": "https://doi.org/10.1007/978-3-032-04971-1_60",
+ "doi": "10.1007/978-3-032-04971-1_60",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

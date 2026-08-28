@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Server-Side Stepsizes and Sampling Without Replacement Provably Help in Federated Optimization",
+ "short": "Server",
+ "year": 2023,
+ "url": "https://doi.org/10.1145/3630048.3630187",
+ "doi": "10.1145/3630048.3630187",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

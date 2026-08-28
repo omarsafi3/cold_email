@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "High-Quality Temporal Link Prediction for Weighted Dynamic Graphs via Inductive Embedding Aggregation",
+ "short": "High",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/tkde.2023.3238360",
+ "doi": "10.1109/tkde.2023.3238360",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

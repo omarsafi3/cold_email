@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Diffusion Models for Inverse Problems in Medical Imaging",
+ "short": "Diffusion Models for Inverse Problems in Medical Imaging",
+ "year": 2025,
+ "url": "https://doi.org/10.1007/978-3-031-80965-1_7",
+ "doi": "10.1007/978-3-031-80965-1_7",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

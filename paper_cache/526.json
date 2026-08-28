@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Zero-Shot Medical Phrase Grounding With Off-the-Shelf Diffusion Models",
+ "short": "Zero",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/jbhi.2024.3494246",
+ "doi": "10.1109/jbhi.2024.3494246",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

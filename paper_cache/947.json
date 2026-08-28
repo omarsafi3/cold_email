@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Diffusion-Based Visual Art Creation: A Survey and New Perspectives",
+ "short": "Diffusion",
+ "year": 2025,
+ "url": "https://doi.org/10.1145/3728459",
+ "doi": "10.1145/3728459",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

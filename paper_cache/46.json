@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Can Small GenAI Language Models Rival Large Language Models in Understanding Application Behavior?",
+ "short": "Can Small GenAI Language Models Rival Large Language Models in",
+ "year": 2025,
+ "url": "https://doi.org/10.48550/arxiv.2511.12576",
+ "doi": "10.48550/arxiv.2511.12576",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

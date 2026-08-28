@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Genie: Generative Interactive Environments",
+ "short": "Genie",
+ "year": 2024,
+ "url": "https://doi.org/10.48550/arxiv.2402.15391",
+ "doi": "10.48550/arxiv.2402.15391",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "generative modeling",
+ "area_fr": "la modélisation générative",
+ "track": "A"
+}

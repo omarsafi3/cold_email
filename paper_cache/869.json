@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "When LLMs Annotate: Reliability Challenges in Low-Resource NLI",
+ "short": "When LLMs Annotate",
+ "year": 2026,
+ "url": "https://doi.org/10.18653/v1/2026.loreslm-1.17",
+ "doi": "10.18653/v1/2026.loreslm-1.17",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

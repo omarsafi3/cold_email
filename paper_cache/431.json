@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Causal Inference Methods for Combining Randomized Trials and Observational Studies: A Review",
+ "short": "Causal Inference Methods for Combining Randomized Trials and Observational Studies",
+ "year": 2024,
+ "url": "https://doi.org/10.1214/23-sts889",
+ "doi": "10.1214/23-sts889",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Autoregressive Large Language Models are Computationally Universal",
+ "short": "Autoregressive Large Language Models are Computationally Universal",
+ "year": 2024,
+ "url": "https://doi.org/10.48550/arxiv.2410.03170",
+ "doi": "10.48550/arxiv.2410.03170",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

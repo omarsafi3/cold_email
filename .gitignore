@@ -1,0 +1,19 @@
+# Environment and Secrets (CRITICAL)
+.env
+*.env.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

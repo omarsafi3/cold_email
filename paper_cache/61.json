@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Differentially Private Fine-tuning of Language Models",
+ "short": "Differentially Private Fine",
+ "year": 2024,
+ "url": "https://doi.org/10.29012/jpc.880",
+ "doi": "10.29012/jpc.880",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

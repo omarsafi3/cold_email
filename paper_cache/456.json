@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Label-Context-Dependent Internal Language Model Estimation for CTC",
+ "short": "Label",
+ "year": 2025,
+ "url": "https://doi.org/10.21437/interspeech.2025-1378",
+ "doi": "10.21437/interspeech.2025-1378",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

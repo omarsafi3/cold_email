@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Benchmarking deep learning‐based low‐dose CT image denoising algorithms",
+ "short": "Benchmarking deep learning‐based low‐dose CT image denoising algorithms",
+ "year": 2024,
+ "url": "https://doi.org/10.1002/mp.17379",
+ "doi": "10.1002/mp.17379",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "ControlNet-XS: Rethinking the Control of Text-to-Image Diffusion Models as Feedback-Control Systems",
+ "short": "ControlNet",
+ "year": 2024,
+ "url": "https://doi.org/10.1007/978-3-031-73223-2_20",
+ "doi": "10.1007/978-3-031-73223-2_20",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

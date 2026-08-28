@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Revisiting Classifier: Transferring Vision-Language Models for Video Recognition",
+ "short": "Revisiting Classifier",
+ "year": 2023,
+ "url": "https://doi.org/10.1609/aaai.v37i3.25386",
+ "doi": "10.1609/aaai.v37i3.25386",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

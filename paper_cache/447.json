@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Sports-QA: A Large-Scale Video Question Answering Benchmark for Complex and Professional Sports",
+ "short": "Sports",
+ "year": 2026,
+ "url": "https://doi.org/10.1007/s11263-026-02734-1",
+ "doi": "10.1007/s11263-026-02734-1",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

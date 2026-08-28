@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Corrector Sampling in Language Models",
+ "short": "Corrector Sampling in Language Models",
+ "year": 2025,
+ "url": "https://doi.org/10.52202/085713-1977",
+ "doi": "10.52202/085713-1977",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

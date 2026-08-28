@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Beyond Outlining: Heterogeneous Recursive Planning for Adaptive Long-form Writing with Language Models",
+ "short": "Beyond Outlining",
+ "year": 2025,
+ "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1254",
+ "doi": "10.18653/v1/2025.emnlp-main.1254",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

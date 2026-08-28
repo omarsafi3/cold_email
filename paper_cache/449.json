@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Diffusion-Based Approximate MPC: Fast and Consistent Imitation of Multi-Modal Action Distributions",
+ "short": "Diffusion",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/iros60139.2025.11247134",
+ "doi": "10.1109/iros60139.2025.11247134",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

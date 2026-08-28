@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Dataflow graphs as complete causal graphs",
+ "short": "Dataflow graphs as complete causal graphs",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/cain58948.2023.00010",
+ "doi": "10.1109/cain58948.2023.00010",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

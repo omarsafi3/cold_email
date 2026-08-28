@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Error Consistency for Machine Learning Evaluation and Validation with Application to Biomedical Diagnostics",
+ "short": "Error Consistency for Machine Learning Evaluation and Validation with Application",
+ "year": 2023,
+ "url": "https://doi.org/10.3390/diagnostics13071315",
+ "doi": "10.3390/diagnostics13071315",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

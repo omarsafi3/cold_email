@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Leveraging MoE-Based Large Language Model for Zero-Shot Multi-Task Semantic Communication",
+ "short": "Leveraging MoE",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/icc52391.2025.11161303",
+ "doi": "10.1109/icc52391.2025.11161303",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

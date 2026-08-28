@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Adaptive Sampling and Clipping for Private Worst-Case Group Optimization",
+ "short": "Adaptive Sampling and Clipping for Private Worst",
+ "year": 2026,
+ "url": "https://doi.org/10.48550/arxiv.2602.10820",
+ "doi": "10.48550/arxiv.2602.10820",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "generative modeling",
+ "area_fr": "la modélisation générative",
+ "track": "A"
+}

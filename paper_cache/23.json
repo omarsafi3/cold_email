@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Exploring Temporal Sensitivity in the Brain Using Multi-timescale Language Models: An EEG Decoding Study",
+ "short": "Exploring Temporal Sensitivity in the Brain Using Multi",
+ "year": 2024,
+ "url": "https://doi.org/10.1162/coli_a_00533",
+ "doi": "10.1162/coli_a_00533",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

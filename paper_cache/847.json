@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Can large language models reason about medical questions?",
+ "short": "Can large language models reason about medical questions?",
+ "year": 2024,
+ "url": "https://doi.org/10.1016/j.patter.2024.100943",
+ "doi": "10.1016/j.patter.2024.100943",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

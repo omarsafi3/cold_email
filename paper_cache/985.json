@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Toward Understanding Generalization and Stability Gaps Between Centralized and Decentralized Federated Learning",
+ "short": "Toward Understanding Generalization and Stability Gaps Between Centralized and Decentralized",
+ "year": 2026,
+ "url": "https://doi.org/10.1109/tpami.2025.3647762",
+ "doi": "10.1109/tpami.2025.3647762",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

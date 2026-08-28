@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "DocReRank: Single-Page Hard Negative Query Generation for Training Multi-Modal RAG Rerankers",
+ "short": "DocReRank",
+ "year": 2025,
+ "url": "https://doi.org/10.18653/v1/2025.emnlp-main.436",
+ "doi": "10.18653/v1/2025.emnlp-main.436",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "What is Your Data Worth to GPT? LLM-Scale Data Valuation with Influence Functions",
+ "short": "What is Your Data Worth to GPT? LLM",
+ "year": 2025,
+ "url": "https://doi.org/10.52202/085713-4883",
+ "doi": "10.52202/085713-4883",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

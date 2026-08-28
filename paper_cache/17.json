@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "TabReason: A Reinforcement Learning-Enhanced Reasoning LLM for Explainable Tabular Data Prediction",
+ "short": "TabReason",
+ "year": 2025,
+ "url": "https://doi.org/10.48550/arxiv.2505.21807",
+ "doi": "10.48550/arxiv.2505.21807",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

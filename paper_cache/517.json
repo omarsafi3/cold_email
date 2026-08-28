@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Analyzing and Adapting Large Language Models for Few-Shot\n                    Multilingual NLU: Are We There Yet?",
+ "short": "Analyzing and Adapting Large Language Models for Few",
+ "year": 2025,
+ "url": "https://doi.org/10.1162/tacl.a.33",
+ "doi": "10.1162/tacl.a.33",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

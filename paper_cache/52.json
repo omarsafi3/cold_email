@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "An RNA foundation model enables discovery of disease mechanisms and candidate therapeutics",
+ "short": "An RNA foundation model enables discovery of disease mechanisms and",
+ "year": 2023,
+ "url": "https://doi.org/10.1101/2023.09.20.558508",
+ "doi": "10.1101/2023.09.20.558508",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

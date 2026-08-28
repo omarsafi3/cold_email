@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Highly Undersampled MRI Reconstruction via a Single Posterior Sampling of Diffusion Models",
+ "short": "Highly Undersampled MRI Reconstruction via a Single Posterior Sampling of",
+ "year": 2025,
+ "url": "https://doi.org/10.22541/au.176253018.86072169/v1",
+ "doi": "10.22541/au.176253018.86072169/v1",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

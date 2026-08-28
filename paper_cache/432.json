@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Analyzing Fine-Tuning Representation Shift for Multimodal LLMs Steering",
+ "short": "Analyzing Fine",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/iccv51701.2025.00213",
+ "doi": "10.1109/iccv51701.2025.00213",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

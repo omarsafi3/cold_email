@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Learning by Surprise: Adaptive Mitigation of Model Collapse in Large Language Models",
+ "short": "Learning by Surprise",
+ "year": 2026,
+ "url": "https://doi.org/10.1145/3828663",
+ "doi": "10.1145/3828663",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

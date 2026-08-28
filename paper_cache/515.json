@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Epic-Sounds: A Large-Scale Dataset of Actions that Sound",
+ "short": "Epic",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/icassp49357.2023.10096198",
+ "doi": "10.1109/icassp49357.2023.10096198",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

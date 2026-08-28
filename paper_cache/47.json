@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "EMG-based wake gestures eliminate false activations during out-of-set activities of daily living: an online myoelectric control study",
+ "short": "EMG",
+ "year": 2025,
+ "url": "https://doi.org/10.1088/1741-2552/ada4df",
+ "doi": "10.1088/1741-2552/ada4df",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

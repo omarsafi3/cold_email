@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Fully automated imaging protocol independent system for pituitary adenoma segmentation: a convolutional neural network—based model on sparsely annotated MRI",
+ "short": "Fully automated imaging protocol independent system for pituitary adenoma segmentation",
+ "year": 2023,
+ "url": "https://doi.org/10.1007/s10143-023-02014-3",
+ "doi": "10.1007/s10143-023-02014-3",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

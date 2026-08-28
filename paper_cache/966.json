@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Distribution-Regularized Federated Learning on Non-IID Data",
+ "short": "Distribution",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/icde55515.2023.00164",
+ "doi": "10.1109/icde55515.2023.00164",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

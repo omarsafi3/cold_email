@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Do Diacritics Matter? Evaluating the Impact of Arabic Diacritics on Tokenization and LLM Benchmarks",
+ "short": "Do Diacritics Matter? Evaluating the Impact of Arabic Diacritics on",
+ "year": 2026,
+ "url": "https://doi.org/10.18653/v1/2026.findings-eacl.22",
+ "doi": "10.18653/v1/2026.findings-eacl.22",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

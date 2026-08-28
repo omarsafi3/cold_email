@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Epic-Level Text Generation with LLM through Auto-prompted Reinforcement Learning",
+ "short": "Epic",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/ijcnn60899.2024.10650358",
+ "doi": "10.1109/ijcnn60899.2024.10650358",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}

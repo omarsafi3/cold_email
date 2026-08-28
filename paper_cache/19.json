@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives",
+ "short": "Ego",
+ "year": 2024,
+ "url": "https://doi.org/10.1109/cvpr52733.2024.01834",
+ "doi": "10.1109/cvpr52733.2024.01834",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

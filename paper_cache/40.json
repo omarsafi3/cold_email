@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "FedWeight: mitigating covariate shift of federated learning on electronic health records data through patients re-weighting",
+ "short": "FedWeight",
+ "year": 2025,
+ "url": "https://doi.org/10.1038/s41746-025-01661-8",
+ "doi": "10.1038/s41746-025-01661-8",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "federated and distributed learning",
+ "area_fr": "apprentissage fédéré et distribué",
+ "track": "B"
+}

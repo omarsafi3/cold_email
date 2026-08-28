@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Vocodage WavLM vers audio en français : Ablation des couches et supervision adversariale comme fondation pour la conversion de voix continue",
+ "short": "Vocodage WavLM vers audio en français",
+ "year": 2026,
+ "url": "https://doi.org/10.21437/jep.2026-44",
+ "doi": "10.21437/jep.2026-44",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

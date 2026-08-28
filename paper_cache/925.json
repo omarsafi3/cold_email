@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Efficient Diffusion Model for Image Restoration by Residual Shifting",
+ "short": "Efficient Diffusion Model for Image Restoration by Residual Shifting",
+ "year": 2025,
+ "url": "https://doi.org/10.1109/tpami.2024.3461721",
+ "doi": "10.1109/tpami.2024.3461721",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "discrete and continuous diffusion models",
+ "area_fr": "la modélisation générative par diffusion",
+ "track": "A"
+}

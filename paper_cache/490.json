@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "Recur, Attend or Convolve? On Whether Temporal Modeling Matters for Cross-Domain Robustness in Action Recognition",
+ "short": "Recur, Attend or Convolve? On Whether Temporal Modeling Matters for",
+ "year": 2023,
+ "url": "https://doi.org/10.1109/wacv56688.2023.00418",
+ "doi": "10.1109/wacv56688.2023.00418",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "Multi-task Bayesian model combining FDG-PET/CT imaging and clinical data for interpretable high-grade prostate cancer prognosis",
+ "short": "Multi",
+ "year": 2024,
+ "url": "https://doi.org/10.1038/s41598-024-77498-0",
+ "doi": "10.1038/s41598-024-77498-0",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "medical image analysis",
+ "area_fr": "l'imagerie médicale",
+ "track": "B"
+}

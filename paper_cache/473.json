@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "In-domain versus out-of-domain transfer learning in plankton image classification",
+ "short": "In",
+ "year": 2023,
+ "url": "https://doi.org/10.1038/s41598-023-37627-7",
+ "doi": "10.1038/s41598-023-37627-7",
+ "source": "Crossref",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

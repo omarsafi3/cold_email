@@ -1,0 +1,14 @@
+{
+ "status": "no_topical",
+ "title": "HyperMixer: An MLP-based Low Cost Alternative to Transformers",
+ "short": "HyperMixer",
+ "year": 2023,
+ "url": "https://doi.org/10.18653/v1/2023.acl-long.871",
+ "doi": "10.18653/v1/2023.acl-long.871",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": false,
+ "area_en": "machine learning research",
+ "area_fr": "la recherche en apprentissage automatique",
+ "track": "A"
+}

@@ -1,0 +1,14 @@
+{
+ "status": "paper_verified",
+ "title": "The Great Nugget Recall: Automating Fact Extraction and RAG Evaluation with Large Language Models",
+ "short": "The Great Nugget Recall",
+ "year": 2025,
+ "url": "https://doi.org/10.1145/3726302.3730090",
+ "doi": "10.1145/3726302.3730090",
+ "source": "OpenAlex",
+ "authors_verified": true,
+ "topical": true,
+ "area_en": "efficient language-model generation",
+ "area_fr": "la génération de langage efficace",
+ "track": "A"
+}
